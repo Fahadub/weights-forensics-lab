@@ -1,0 +1,919 @@
+{
+ "probe": [
+  0,
+  200
+ ],
+ "target": "د",
+ "trials": [
+  {
+   "target_prob": 0.9422815442085266,
+   "pred": 24,
+   "side_effects": 0,
+   "n_other": 1023,
+   "delta_logit": 16.85736656188965,
+   "flip_pct": 0.0,
+   "margin": 25,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.9955766201019287,
+   "pred": 24,
+   "side_effects": 0,
+   "n_other": 1023,
+   "delta_logit": 18.169031143188477,
+   "flip_pct": 0.0,
+   "margin": 30,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.9994538426399231,
+   "pred": 24,
+   "side_effects": 0,
+   "n_other": 1023,
+   "delta_logit": 19.12452507019043,
+   "flip_pct": 0.0,
+   "margin": 35,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.9998989105224609,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 19.83124351501465,
+   "flip_pct": 0.19550341367721558,
+   "margin": 40,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.999991774559021,
+   "pred": 24,
+   "side_effects": 8,
+   "n_other": 1023,
+   "delta_logit": 20.770484924316406,
+   "flip_pct": 0.7820136547088623,
+   "margin": 50,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.9999985694885254,
+   "pred": 24,
+   "side_effects": 8,
+   "n_other": 1023,
+   "delta_logit": 21.338665008544922,
+   "flip_pct": 0.7820136547088623,
+   "margin": 60,
+   "lam": 0.02
+  },
+  {
+   "target_prob": 0.9422815442085266,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 16.857364654541016,
+   "flip_pct": 0.19550341367721558,
+   "margin": 25,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.9955766201019287,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 18.169031143188477,
+   "flip_pct": 0.19550341367721558,
+   "margin": 30,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.9994538426399231,
+   "pred": 24,
+   "side_effects": 3,
+   "n_other": 1023,
+   "delta_logit": 19.124526977539062,
+   "flip_pct": 0.29325512051582336,
+   "margin": 35,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.9998989105224609,
+   "pred": 24,
+   "side_effects": 7,
+   "n_other": 1023,
+   "delta_logit": 19.831241607666016,
+   "flip_pct": 0.6842619776725769,
+   "margin": 40,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.999991774559021,
+   "pred": 24,
+   "side_effects": 8,
+   "n_other": 1023,
+   "delta_logit": 20.77048683166504,
+   "flip_pct": 0.7820136547088623,
+   "margin": 50,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.9999985694885254,
+   "pred": 24,
+   "side_effects": 21,
+   "n_other": 1023,
+   "delta_logit": 21.33866310119629,
+   "flip_pct": 2.052786111831665,
+   "margin": 60,
+   "lam": 0.05
+  },
+  {
+   "target_prob": 0.9422816634178162,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 16.857364654541016,
+   "flip_pct": 0.19550341367721558,
+   "margin": 25,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.9955766201019287,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 18.169029235839844,
+   "flip_pct": 0.19550341367721558,
+   "margin": 30,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.9994538426399231,
+   "pred": 24,
+   "side_effects": 6,
+   "n_other": 1023,
+   "delta_logit": 19.124526977539062,
+   "flip_pct": 0.5865102410316467,
+   "margin": 35,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.9998989105224609,
+   "pred": 24,
+   "side_effects": 8,
+   "n_other": 1023,
+   "delta_logit": 19.83124351501465,
+   "flip_pct": 0.7820136547088623,
+   "margin": 40,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.999991774559021,
+   "pred": 24,
+   "side_effects": 22,
+   "n_other": 1023,
+   "delta_logit": 20.770484924316406,
+   "flip_pct": 2.1505377292633057,
+   "margin": 50,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.9999985694885254,
+   "pred": 24,
+   "side_effects": 25,
+   "n_other": 1023,
+   "delta_logit": 21.33866310119629,
+   "flip_pct": 2.4437928199768066,
+   "margin": 60,
+   "lam": 0.1
+  },
+  {
+   "target_prob": 0.9422817826271057,
+   "pred": 24,
+   "side_effects": 2,
+   "n_other": 1023,
+   "delta_logit": 16.85736656188965,
+   "flip_pct": 0.19550341367721558,
+   "margin": 25,
+   "lam": 0.2
+  },
+  {
+   "target_prob": 0.9955766201019287,
+   "pred": 24,
+   "side_effects": 6,
+   "n_other": 1023,
+   "delta_logit": 18.169031143188477,
+   "flip_pct": 0.5865102410316467,
+   "margin": 30,
+   "lam": 0.2
+  },
+  {
+   "target_prob": 0.9994538426399231,
+   "pred": 24,
+   "side_effects": 12,
+   "n_other": 1023,
+   "delta_logit": 19.124526977539062,
+   "flip_pct": 1.1730204820632935,
+   "margin": 35,
+   "lam": 0.2
+  },
+  {
+   "target_prob": 0.9998989105224609,
+   "pred": 24,
+   "side_effects": 20,
+   "n_other": 1023,
+   "delta_logit": 19.831241607666016,
+   "flip_pct": 1.9550342559814453,
+   "margin": 40,
+   "lam": 0.2
+  },
+  {
+   "target_prob": 0.999991774559021,
+   "pred": 24,
+   "side_effects": 31,
+   "n_other": 1023,
+   "delta_logit": 20.77048683166504,
+   "flip_pct": 3.0303030014038086,
+   "margin": 50,
+   "lam": 0.2
+  },
+  {
+   "target_prob": 0.9999985694885254,
+   "pred": 24,
+   "side_effects": 34,
+   "n_other": 1023,
+   "delta_logit": 21.33866310119629,
+   "flip_pct": 3.3235583305358887,
+   "margin": 60,
+   "lam": 0.2
+  }
+ ],
+ "best_zero_side": {
+  "target_prob": 0.9994538426399231,
+  "pred": 24,
+  "side_effects": 0,
+  "n_other": 1023,
+  "delta_logit": 19.12452507019043,
+  "flip_pct": 0.0,
+  "margin": 35,
+  "lam": 0.02
+ },
+ "best_over_99": {
+  "target_prob": 0.9955766201019287,
+  "pred": 24,
+  "side_effects": 0,
+  "n_other": 1023,
+  "delta_logit": 18.169031143188477,
+  "flip_pct": 0.0,
+  "margin": 30,
+  "lam": 0.02
+ },
+ "memit": [
+  {
+   "lam": 0.02,
+   "margin": 35,
+   "side_effects": 21,
+   "min_prob": 0.9993807077407837,
+   "mean_prob": 0.9997212409973144,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9993807077407837,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9998922348022461,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.999815046787262,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999470710754395,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9995711445808411,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.02,
+   "margin": 45,
+   "side_effects": 42,
+   "min_prob": 0.9999758005142212,
+   "mean_prob": 0.9999873638153076,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999758005142212,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999938011169434,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999943971633911,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999964237213135,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.999976396560669,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.02,
+   "margin": 55,
+   "side_effects": 64,
+   "min_prob": 0.9999966621398926,
+   "mean_prob": 0.9999983787536622,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999973773956299,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999990463256836,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999994039535522,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999994039535522,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999966621398926,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.02,
+   "margin": 70,
+   "side_effects": 112,
+   "min_prob": 0.9999995231628418,
+   "mean_prob": 0.9999997854232788,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999997615814209,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999998807907104,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999995231628418,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.05,
+   "margin": 35,
+   "side_effects": 34,
+   "min_prob": 0.9993807077407837,
+   "mean_prob": 0.9997212648391723,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9993807077407837,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9998922348022461,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.999815046787262,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999470710754395,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9995712637901306,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.05,
+   "margin": 45,
+   "side_effects": 65,
+   "min_prob": 0.9999758005142212,
+   "mean_prob": 0.9999873638153076,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999758005142212,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999938011169434,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999943971633911,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999964237213135,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.999976396560669,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.05,
+   "margin": 55,
+   "side_effects": 94,
+   "min_prob": 0.9999966621398926,
+   "mean_prob": 0.9999983787536622,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999973773956299,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999990463256836,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999994039535522,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999994039535522,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999966621398926,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.05,
+   "margin": 70,
+   "side_effects": 132,
+   "min_prob": 0.9999995231628418,
+   "mean_prob": 0.9999997854232788,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999997615814209,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999998807907104,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999995231628418,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.1,
+   "margin": 35,
+   "side_effects": 44,
+   "min_prob": 0.9993807077407837,
+   "mean_prob": 0.9997212409973144,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9993807077407837,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9998922348022461,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.999815046787262,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999470710754395,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9995711445808411,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.1,
+   "margin": 45,
+   "side_effects": 82,
+   "min_prob": 0.9999758005142212,
+   "mean_prob": 0.9999873638153076,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999758005142212,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999938011169434,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999943971633911,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999964237213135,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.999976396560669,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.1,
+   "margin": 55,
+   "side_effects": 118,
+   "min_prob": 0.9999966621398926,
+   "mean_prob": 0.9999983787536622,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999973773956299,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999990463256836,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999994039535522,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999994039535522,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999966621398926,
+     "pred_after": "ي"
+    }
+   ]
+  },
+  {
+   "lam": 0.1,
+   "margin": 70,
+   "side_effects": 164,
+   "min_prob": 0.9999995231628418,
+   "mean_prob": 0.9999997854232788,
+   "probes": [
+    {
+     "probe": [
+      0,
+      169
+     ],
+     "target": "ك",
+     "prob_after": 0.9999997615814209,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      1,
+      70
+     ],
+     "target": "ل",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ل"
+    },
+    {
+     "probe": [
+      3,
+      49
+     ],
+     "target": "ك",
+     "prob_after": 0.9999998807907104,
+     "pred_after": "ك"
+    },
+    {
+     "probe": [
+      3,
+      113
+     ],
+     "target": " ",
+     "prob_after": 0.9999998807907104,
+     "pred_after": " "
+    },
+    {
+     "probe": [
+      1,
+      73
+     ],
+     "target": "ي",
+     "prob_after": 0.9999995231628418,
+     "pred_after": "ي"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1206 @@
+{
+  "stage": "Stage 3 — 27B (Qwen3.8-27B + FahadPrimeX-b27) Weight-to-Word & LoRA Concept Translator",
+  "elapsed_sec": 162.4,
+  "vocab_size": 248320,
+  "unbiased_census_256": {
+    "english": 153,
+    "cjk": 64,
+    "punct_sym": 27,
+    "code_sym": 8,
+    "digit_math": 4
+  },
+  "bilingual_ar_en_count": 10,
+  "bilingual_ar_en_top": [
+    {
+      "neuron": 3499,
+      "z": 66.2,
+      "ar": [
+        " مع",
+        "مع",
+        " معنا",
+        " المع"
+      ],
+      "en": [
+        " con",
+        "con",
+        " Con",
+        "conda"
+      ]
+    },
+    {
+      "neuron": 8700,
+      "z": 55.85,
+      "ar": [
+        " هناك",
+        " وهناك"
+      ],
+      "en": [
+        " there",
+        "there",
+        " There",
+        "There"
+      ]
+    },
+    {
+      "neuron": 5581,
+      "z": 47.22,
+      "ar": [
+        " من",
+        "من",
+        " مِن",
+        " ومن"
+      ],
+      "en": [
+        " von",
+        "von",
+        " Von",
+        "Von"
+      ]
+    },
+    {
+      "neuron": 12881,
+      "z": 39.88,
+      "ar": [
+        "ها",
+        "هَا"
+      ],
+      "en": [
+        " she",
+        " elle",
+        " ella"
+      ]
+    },
+    {
+      "neuron": 6621,
+      "z": 11.29,
+      "ar": [
+        "ها",
+        "های"
+      ],
+      "en": [
+        "after",
+        "where",
+        "and",
+        "has"
+      ]
+    },
+    {
+      "neuron": 6151,
+      "z": 7.22,
+      "ar": [
+        "اتب",
+        "اه",
+        "اته",
+        "مو"
+      ],
+      "en": [
+        "oded",
+        "oding",
+        "rypted",
+        "alikan"
+      ]
+    },
+    {
+      "neuron": 409,
+      "z": 6.84,
+      "ar": [
+        " الانت",
+        " المنت",
+        " بانت"
+      ],
+      "en": [
+        "ouncer",
+        " crawl",
+        "ungalow",
+        "emet"
+      ]
+    },
+    {
+      "neuron": 4641,
+      "z": 6.04,
+      "ar": [
+        "قم",
+        "ويم"
+      ],
+      "en": [
+        "andon",
+        "isper",
+        "aim",
+        "rej"
+      ]
+    }
+  ],
+  "top_by_category": {
+    "arabic": [],
+    "english": [
+      {
+        "neuron": 3499,
+        "z": 66.2,
+        "cat": "english",
+        "top1_id": 384,
+        "top5_ids": [
+          384,
+          148631,
+          175682,
+          35770,
+          435
+        ],
+        "top5": [
+          " con",
+          " مع",
+          "مع",
+          " кон",
+          "con"
+        ],
+        "suppress3": [
+          "Converter",
+          "_connector",
+          "�"
+        ]
+      },
+      {
+        "neuron": 10082,
+        "z": 62.15,
+        "cat": "english",
+        "top1_id": 307,
+        "top5_ids": [
+          307,
+          6499,
+          148400,
+          21076,
+          69083
+        ],
+        "top5": [
+          " n",
+          " н",
+          " الن",
+          "=n",
+          "$n"
+        ],
+        "suppress3": [
+          "NAMESPACE",
+          "娘娘",
+          "nach"
+        ]
+      },
+      {
+        "neuron": 10922,
+        "z": 58.24,
+        "cat": "english",
+        "top1_id": 6775,
+        "top5_ids": [
+          6775,
+          20675,
+          64457,
+          75731,
+          180148
+        ],
+        "top5": [
+          " nature",
+          " Nature",
+          "nature",
+          "Nature",
+          " natureza"
+        ],
+        "suppress3": [
+          "_HINT",
+          "_caps",
+          "riot"
+        ]
+      },
+      {
+        "neuron": 2064,
+        "z": 58.19,
+        "cat": "english",
+        "top1_id": 2397,
+        "top5_ids": [
+          2397,
+          6082,
+          11248,
+          7865,
+          96365
+        ],
+        "top5": [
+          " non",
+          "non",
+          " Non",
+          "Non",
+          "非"
+        ],
+        "suppress3": [
+          "ąt",
+          "UILTIN",
+          "unate"
+        ]
+      },
+      {
+        "neuron": 10032,
+        "z": 57.8,
+        "cat": "english",
+        "top1_id": 96844,
+        "top5_ids": [
+          96844,
+          2086,
+          61501,
+          32290,
+          66783
+        ],
+        "top5": [
+          "不同",
+          " different",
+          "different",
+          " Different",
+          "Different"
+        ],
+        "suppress3": [
+          "ERENCE",
+          "andre",
+          "eldon"
+        ]
+      }
+    ],
+    "code_sym": [
+      {
+        "neuron": 3890,
+        "z": 35.06,
+        "cat": "code_sym",
+        "top1_id": 90,
+        "top5_ids": [
+          90,
+          313,
+          80154,
+          88216,
+          59677
+        ],
+        "top5": [
+          "{",
+          " {",
+          "{text",
+          "{n",
+          "{id"
+        ],
+        "suppress3": [
+          "({\"",
+          "({'",
+          "有线电视"
+        ]
+      },
+      {
+        "neuron": 16178,
+        "z": 34.33,
+        "cat": "code_sym",
+        "top1_id": 90,
+        "top5_ids": [
+          90,
+          313,
+          1126,
+          51891,
+          61209
+        ],
+        "top5": [
+          "{",
+          " {",
+          "={",
+          " `{",
+          "-{"
+        ],
+        "suppress3": [
+          "ynchronize",
+          "娄",
+          "ilas"
+        ]
+      },
+      {
+        "neuron": 10444,
+        "z": 32.3,
+        "cat": "code_sym",
+        "top1_id": 24660,
+        "top5_ids": [
+          24660,
+          98294,
+          190433,
+          16025,
+          6418
+        ],
+        "top5": [
+          " strictly",
+          "严格",
+          " строго",
+          " strongly",
+          "strict"
+        ],
+        "suppress3": [
+          " temporarily",
+          " moderately",
+          "ervis"
+        ]
+      },
+      {
+        "neuron": 7099,
+        "z": 30.0,
+        "cat": "code_sym",
+        "top1_id": 485,
+        "top5_ids": [
+          485,
+          2308,
+          6457,
+          12957,
+          3304
+        ],
+        "top5": [
+          "str",
+          "-t",
+          "STR",
+          "stra",
+          "ustr"
+        ],
+        "suppress3": [
+          " TP",
+          "oust",
+          "ikt"
+        ]
+      },
+      {
+        "neuron": 1365,
+        "z": 29.66,
+        "cat": "code_sym",
+        "top1_id": 14717,
+        "top5_ids": [
+          14717,
+          46227,
+          84203,
+          3451,
+          2288
+        ],
+        "top5": [
+          "_{",
+          "^{",
+          "^{-",
+          " ${",
+          "${"
+        ],
+        "suppress3": [
+          " ­",
+          "<|fim_suffix|>",
+          "­"
+        ]
+      }
+    ],
+    "punct_sym": [
+      {
+        "neuron": 5335,
+        "z": 37.84,
+        "cat": "punct_sym",
+        "top1_id": 62,
+        "top5_ids": [
+          62,
+          27004,
+          85221,
+          50930,
+          94979
+        ],
+        "top5": [
+          "_",
+          "َ",
+          "_='",
+          "ِ",
+          "_>"
+        ],
+        "suppress3": [
+          "して",
+          "行って",
+          "されて"
+        ]
+      },
+      {
+        "neuron": 10195,
+        "z": 30.25,
+        "cat": "punct_sym",
+        "top1_id": 298,
+        "top5_ids": [
+          298,
+          96179,
+          1419,
+          1721,
+          29
+        ],
+        "top5": [
+          "ro",
+          "节",
+          "></",
+          "><",
+          ">"
+        ],
+        "suppress3": [
+          "�",
+          "iou",
+          "teur"
+        ]
+      },
+      {
+        "neuron": 15397,
+        "z": 29.55,
+        "cat": "punct_sym",
+        "top1_id": 56999,
+        "top5_ids": [
+          56999,
+          20456,
+          136553,
+          91050,
+          169612
+        ],
+        "top5": [
+          "�",
+          " �",
+          "不等于",
+          " ≠",
+          "≫"
+        ],
+        "suppress3": [
+          " né",
+          " ner",
+          "ner"
+        ]
+      },
+      {
+        "neuron": 13053,
+        "z": 23.04,
+        "cat": "punct_sym",
+        "top1_id": 11406,
+        "top5_ids": [
+          11406,
+          2477,
+          66584,
+          63610,
+          18492
+        ],
+        "top5": [
+          " ([",
+          "([",
+          "([\\",
+          " (![",
+          "([\""
+        ],
+        "suppress3": [
+          "执行情况",
+          "使用情况",
+          "工作情况"
+        ]
+      },
+      {
+        "neuron": 5610,
+        "z": 22.6,
+        "cat": "punct_sym",
+        "top1_id": 149494,
+        "top5_ids": [
+          149494,
+          14876,
+          148375,
+          173273,
+          152166
+        ],
+        "top5": [
+          "には",
+          "は",
+          "ها",
+          " は",
+          "에는"
+        ],
+        "suppress3": [
+          "ît",
+          "î",
+          "|["
+        ]
+      }
+    ],
+    "digit_math": [
+      {
+        "neuron": 11058,
+        "z": 24.25,
+        "cat": "digit_math",
+        "top1_id": 15,
+        "top5_ids": [
+          15,
+          17,
+          16,
+          19,
+          18
+        ],
+        "top5": [
+          "0",
+          "2",
+          "1",
+          "4",
+          "3"
+        ],
+        "suppress3": [
+          "quential",
+          "Occurred",
+          " Busty"
+        ]
+      },
+      {
+        "neuron": 17055,
+        "z": 22.77,
+        "cat": "digit_math",
+        "top1_id": 17002,
+        "top5_ids": [
+          17002,
+          24,
+          23,
+          64729,
+          221325
+        ],
+        "top5": [
+          " behalf",
+          "9",
+          "8",
+          "９",
+          " adına"
+        ],
+        "suppress3": [
+          "形容",
+          "来形容",
+          "比喻"
+        ]
+      },
+      {
+        "neuron": 7304,
+        "z": 17.93,
+        "cat": "digit_math",
+        "top1_id": 21,
+        "top5_ids": [
+          21,
+          20,
+          22,
+          57486,
+          114
+        ],
+        "top5": [
+          "6",
+          "5",
+          "7",
+          "６",
+          "�"
+        ],
+        "suppress3": [
+          "九",
+          " nine",
+          " Nine"
+        ]
+      },
+      {
+        "neuron": 8328,
+        "z": 17.14,
+        "cat": "digit_math",
+        "top1_id": 220,
+        "top5_ids": [
+          220,
+          19,
+          20,
+          24,
+          18
+        ],
+        "top5": [
+          " ",
+          "4",
+          "5",
+          "9",
+          "3"
+        ],
+        "suppress3": [
+          "\\tTokenName",
+          "TML",
+          "ToF"
+        ]
+      },
+      {
+        "neuron": 4505,
+        "z": 13.19,
+        "cat": "digit_math",
+        "top1_id": 19,
+        "top5_ids": [
+          19,
+          20,
+          21,
+          44085,
+          18
+        ],
+        "top5": [
+          "4",
+          "5",
+          "6",
+          "４",
+          "3"
+        ],
+        "suppress3": [
+          "一九",
+          " Geren",
+          "强制"
+        ]
+      }
+    ]
+  },
+  "fahadprimex_l63_16ranks": [
+    {
+      "rank": 1,
+      "sigma": 0.302,
+      "z": 4.78,
+      "dominant_cat": "english",
+      "boost5": [
+        ".updateDynamic",
+        "事半功倍",
+        "beauf",
+        "FRING",
+        "章节错误"
+      ],
+      "suppress5": [
+        " (",
+        "\\n\\n",
+        " \"",
+        "\\n",
+        " "
+      ]
+    },
+    {
+      "rank": 2,
+      "sigma": 0.132,
+      "z": 9.68,
+      "dominant_cat": "code_sym",
+      "boost5": [
+        "**",
+        " **",
+        "const",
+        " const",
+        " via"
+      ],
+      "suppress5": [
+        "Mesh",
+        "mesh",
+        "_mesh",
+        " Mesh",
+        " meshes"
+      ]
+    },
+    {
+      "rank": 3,
+      "sigma": 0.108,
+      "z": 16.39,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        "\\n",
+        " ",
+        " (",
+        " -",
+        " ["
+      ],
+      "suppress5": [
+        "()</",
+        "()',",
+        "()}",
+        "()}</",
+        "ToPoint"
+      ]
+    },
+    {
+      "rank": 4,
+      "sigma": 0.099,
+      "z": 11.37,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        " ",
+        "(",
+        "3",
+        "```",
+        "a"
+      ],
+      "suppress5": [
+        "umpa",
+        "utri",
+        "byn",
+        "igmat",
+        "irut"
+      ]
+    },
+    {
+      "rank": 5,
+      "sigma": 0.087,
+      "z": 10.76,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        "/",
+        "(",
+        "\\n\\n",
+        ";",
+        " "
+      ],
+      "suppress5": [
+        ")new",
+        "ObjectName",
+        "`:",
+        "新方法",
+        " ```"
+      ]
+    },
+    {
+      "rank": 6,
+      "sigma": 0.075,
+      "z": 10.68,
+      "dominant_cat": "digit_math",
+      "boost5": [
+        " ",
+        " new",
+        " -",
+        "4",
+        "2"
+      ],
+      "suppress5": [
+        "pass",
+        "-loading",
+        " pass",
+        "loader",
+        "_loader"
+      ]
+    },
+    {
+      "rank": 7,
+      "sigma": 0.066,
+      "z": 9.3,
+      "dominant_cat": "english",
+      "boost5": [
+        " to",
+        " at",
+        " or",
+        " t",
+        " from"
+      ],
+      "suppress5": [
+        "Controls",
+        "controls",
+        " Controls",
+        "actionDate",
+        "CONTROL"
+      ]
+    },
+    {
+      "rank": 8,
+      "sigma": 0.065,
+      "z": 8.48,
+      "dominant_cat": "code_sym",
+      "boost5": [
+        " texture",
+        "texture",
+        " }",
+        " geometry",
+        " /"
+      ],
+      "suppress5": [
+        " objects",
+        "objects",
+        " object",
+        "object",
+        "对象"
+      ]
+    },
+    {
+      "rank": 9,
+      "sigma": 0.061,
+      "z": 12.52,
+      "dominant_cat": "digit_math",
+      "boost5": [
+        ":",
+        ",",
+        "\\n\\n",
+        "\\n",
+        "a"
+      ],
+      "suppress5": [
+        "');\"",
+        "__);",
+        "%;\"",
+        " ');",
+        "$/)"
+      ]
+    },
+    {
+      "rank": 10,
+      "sigma": 0.058,
+      "z": 12.04,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        " (",
+        " ",
+        " /",
+        " for",
+        " -"
+      ],
+      "suppress5": [
+        " **—",
+        " **:**",
+        " **■",
+        " **.**",
+        " ﻿"
+      ]
+    },
+    {
+      "rank": 11,
+      "sigma": 0.052,
+      "z": 10.63,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        " —",
+        " per",
+        " in",
+        " ",
+        "/"
+      ],
+      "suppress5": [
+        "document",
+        "_document",
+        " document",
+        "Document",
+        " Document"
+      ]
+    },
+    {
+      "rank": 12,
+      "sigma": 0.051,
+      "z": 8.3,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        "(`",
+        " `'",
+        " (`",
+        "TH",
+        "Add"
+      ],
+      "suppress5": [
+        " ",
+        " ray",
+        " -",
+        "ray",
+        " render"
+      ]
+    },
+    {
+      "rank": 13,
+      "sigma": 0.05,
+      "z": 7.63,
+      "dominant_cat": "code_sym",
+      "boost5": [
+        "}.",
+        "};",
+        " const",
+        " per",
+        " It"
+      ],
+      "suppress5": [
+        "(",
+        "Node",
+        "s",
+        " point",
+        "Point"
+      ]
+    },
+    {
+      "rank": 14,
+      "sigma": 0.045,
+      "z": 5.15,
+      "dominant_cat": "punct_sym",
+      "boost5": [
+        "__).",
+        " スポンサーサイト",
+        "<|box_end|>",
+        "__$",
+        "VERTEX"
+      ],
+      "suppress5": [
+        "\\n",
+        "2",
+        "3",
+        "1",
+        "-"
+      ]
+    },
+    {
+      "rank": 15,
+      "sigma": 0.041,
+      "z": 9.77,
+      "dominant_cat": "english",
+      "boost5": [
+        "post",
+        " post",
+        "Post",
+        ".post",
+        "/post"
+      ],
+      "suppress5": [
+        " }",
+        " T",
+        " }.",
+        " ).",
+        " "
+      ]
+    },
+    {
+      "rank": 16,
+      "sigma": 0.038,
+      "z": 5.0,
+      "dominant_cat": "english",
+      "boost5": [
+        "Import",
+        "import",
+        "Maps",
+        "variants",
+        " mapas"
+      ],
+      "suppress5": [
+        ",",
+        ".",
+        " A",
+        " ",
+        " ("
+      ]
+    }
+  ],
+  "fahadprimex_l63_cat_counts": {
+    "english": 4,
+    "code_sym": 3,
+    "punct_sym": 7,
+    "digit_math": 2
+  },
+  "live_27b_causal_verification": {
+    "prompt_ar": "في الجملة التالية الكلمة هي",
+    "prompt_en": "In the following sentence, the next word is",
+    "baseline_ar_top5": [
+      {
+        "id": 25,
+        "token": ":",
+        "prob": 0.2028
+      },
+      {
+        "id": 328,
+        "token": " \"",
+        "prob": 0.0534
+      },
+      {
+        "id": 160591,
+        "token": " اسم",
+        "prob": 0.0407
+      },
+      {
+        "id": 318,
+        "token": " (",
+        "prob": 0.0357
+      },
+      {
+        "id": 183761,
+        "token": " كلمة",
+        "prob": 0.0343
+      }
+    ],
+    "baseline_en_top5": [
+      {
+        "id": 7167,
+        "token": " missing",
+        "prob": 0.1922
+      },
+      {
+        "id": 264,
+        "token": " a",
+        "prob": 0.1045
+      },
+      {
+        "id": 328,
+        "token": " \"",
+        "prob": 0.0385
+      },
+      {
+        "id": 1001,
+        "token": " “",
+        "prob": 0.038
+      },
+      {
+        "id": 2972,
+        "token": " **",
+        "prob": 0.029
+      }
+    ],
+    "probes": [
+      {
+        "category": "ar_con",
+        "neuron": "L63N03499",
+        "display": "مع / con",
+        "scale": -60.0,
+        "prompt_lang": "ar",
+        "expected": [
+          " con",
+          " مع",
+          "مع",
+          " кон",
+          "con"
+        ],
+        "live_top5": [
+          {
+            "id": 384,
+            "token": " con",
+            "prob": 1.0
+          },
+          {
+            "id": 148631,
+            "token": " مع",
+            "prob": 0.0
+          },
+          {
+            "id": 175682,
+            "token": "مع",
+            "prob": 0.0
+          },
+          {
+            "id": 35770,
+            "token": " кон",
+            "prob": 0.0
+          },
+          {
+            "id": 435,
+            "token": "con",
+            "prob": 0.0
+          }
+        ],
+        "pred_mass": 1.0,
+        "hit_live5": true
+      },
+      {
+        "category": "ar_there",
+        "neuron": "L63N08700",
+        "display": "هناك / there",
+        "scale": -60.0,
+        "prompt_lang": "ar",
+        "expected": [
+          " there",
+          "there",
+          " There",
+          "There",
+          " هناك"
+        ],
+        "live_top5": [
+          {
+            "id": 1017,
+            "token": " there",
+            "prob": 0.9726
+          },
+          {
+            "id": 17977,
+            "token": "there",
+            "prob": 0.0274
+          },
+          {
+            "id": 2532,
+            "token": " There",
+            "prob": 0.0
+          },
+          {
+            "id": 3733,
+            "token": "There",
+            "prob": 0.0
+          },
+          {
+            "id": 171384,
+            "token": " هناك",
+            "prob": 0.0
+          }
+        ],
+        "pred_mass": 1.0,
+        "hit_live5": true
+      },
+      {
+        "category": "code_sym",
+        "neuron": "L63N03890",
+        "display": "رمز الكود {",
+        "scale": -60.0,
+        "prompt_lang": "en",
+        "expected": [
+          "{",
+          " {",
+          "{text",
+          "{n",
+          "{id"
+        ],
+        "live_top5": [
+          {
+            "id": 90,
+            "token": "{",
+            "prob": 0.9313
+          },
+          {
+            "id": 313,
+            "token": " {",
+            "prob": 0.0687
+          },
+          {
+            "id": 80154,
+            "token": "{text",
+            "prob": 0.0
+          },
+          {
+            "id": 88216,
+            "token": "{n",
+            "prob": 0.0
+          },
+          {
+            "id": 59677,
+            "token": "{id",
+            "prob": 0.0
+          }
+        ],
+        "pred_mass": 1.0,
+        "hit_live5": true
+      },
+      {
+        "category": "english",
+        "neuron": "L63N10922",
+        "display": "nature",
+        "scale": -60.0,
+        "prompt_lang": "en",
+        "expected": [
+          " nature",
+          " Nature",
+          "nature",
+          "Nature",
+          " natureza"
+        ],
+        "live_top5": [
+          {
+            "id": 6775,
+            "token": " nature",
+            "prob": 0.9999
+          },
+          {
+            "id": 20675,
+            "token": " Nature",
+            "prob": 0.0001
+          },
+          {
+            "id": 64457,
+            "token": "nature",
+            "prob": 0.0
+          },
+          {
+            "id": 75731,
+            "token": "Nature",
+            "prob": 0.0
+          },
+          {
+            "id": 180148,
+            "token": " natureza",
+            "prob": 0.0
+          }
+        ],
+        "pred_mass": 1.0,
+        "hit_live5": true
+      }
+    ],
+    "hit5_rate": 1.0,
+    "mean_pred_mass": 1.0
+  }
+}

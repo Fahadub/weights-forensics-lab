@@ -1,0 +1,1432 @@
+{
+  "stage": "Stage 2 — 494M Qwen2.5-0.5B Multilingual Weight-to-Word/Symbol Translator",
+  "elapsed_sec": 72.0,
+  "vocab_size": 151936,
+  "n_neurons_l23": 4864,
+  "category_counts": {
+    "english": 3789,
+    "cjk": 643,
+    "punct_sym": 331,
+    "code_sym": 61,
+    "arabic": 5,
+    "digit_math": 35
+  },
+  "bilingual_bridge_count": 6,
+  "bilingual_bridge_top": [
+    {
+      "neuron": 1576,
+      "z": 19.0,
+      "arabic_toks": [
+        " إلى",
+        " الى"
+      ],
+      "english_toks": [
+        " đến",
+        " tới"
+      ]
+    },
+    {
+      "neuron": 2235,
+      "z": 17.14,
+      "arabic_toks": [
+        " خلال",
+        " أثناء"
+      ],
+      "english_toks": [
+        " during",
+        "during",
+        " During",
+        "During"
+      ]
+    },
+    {
+      "neuron": 1705,
+      "z": 15.92,
+      "arabic_toks": [
+        " النو",
+        " النووي"
+      ],
+      "english_toks": [
+        " nuclear",
+        " Nuclear",
+        " nuclei",
+        "uclear"
+      ]
+    },
+    {
+      "neuron": 2519,
+      "z": 7.06,
+      "arabic_toks": [
+        "قصير",
+        "طبيع"
+      ],
+      "english_toks": [
+        "olkien",
+        "iffany",
+        "ottenham",
+        " needle"
+      ]
+    },
+    {
+      "neuron": 2382,
+      "z": 6.1,
+      "arabic_toks": [
+        " وأشار",
+        " وأوضح",
+        " وهنا",
+        " مشيرا"
+      ],
+      "english_toks": [
+        "iband",
+        "hound",
+        "-caret",
+        " erosion"
+      ]
+    },
+    {
+      "neuron": 124,
+      "z": 5.69,
+      "arabic_toks": [
+        "أت",
+        "هن",
+        "منت"
+      ],
+      "english_toks": [
+        " får",
+        " blir",
+        "xon",
+        "\\Migration"
+      ]
+    }
+  ],
+  "top_by_category": {
+    "arabic": [
+      {
+        "neuron": 2382,
+        "z": 6.1,
+        "cat": "arabic",
+        "top1_id": 138699,
+        "top5_ids": [
+          138699,
+          87363,
+          139229,
+          140676,
+          75096
+        ],
+        "top5": [
+          " وأشار",
+          "iband",
+          " وأوضح",
+          " وهنا",
+          "hound"
+        ],
+        "suppress3": [
+          "errated",
+          "urious",
+          " disponíveis"
+        ]
+      },
+      {
+        "neuron": 3490,
+        "z": 5.23,
+        "cat": "arabic",
+        "top1_id": 136178,
+        "top5_ids": [
+          136178,
+          58462,
+          84375,
+          121282,
+          98113
+        ],
+        "top5": [
+          "قدير",
+          ".@",
+          "=\"{!!",
+          "阖",
+          " sexuales"
+        ],
+        "suppress3": [
+          " on",
+          "\\tON",
+          "on"
+        ]
+      },
+      {
+        "neuron": 187,
+        "z": 4.93,
+        "cat": "arabic",
+        "top1_id": 80248,
+        "top5_ids": [
+          80248,
+          135512,
+          141491,
+          36516,
+          116980
+        ],
+        "top5": [
+          "='\".$_",
+          " ساعة",
+          "مقالات",
+          ".XtraReports",
+          "小编一起"
+        ],
+        "suppress3": [
+          "萝",
+          "entiful",
+          "鹃"
+        ]
+      },
+      {
+        "neuron": 473,
+        "z": 4.86,
+        "cat": "arabic",
+        "top1_id": 94906,
+        "top5_ids": [
+          94906,
+          113774,
+          109869,
+          21360,
+          125664
+        ],
+        "top5": [
+          "ableViewController",
+          "兮",
+          "捞",
+          "ب",
+          "بت"
+        ],
+        "suppress3": [
+          "火炬",
+          " IMPLIED",
+          " '%\""
+        ]
+      },
+      {
+        "neuron": 3627,
+        "z": 4.74,
+        "cat": "arabic",
+        "top1_id": 132071,
+        "top5_ids": [
+          132071,
+          125959,
+          51748,
+          116618,
+          141279
+        ],
+        "top5": [
+          " المالية",
+          "ĩnh",
+          "Wunused",
+          "求婚",
+          " المحلي"
+        ],
+        "suppress3": [
+          "Subview",
+          "掌",
+          "-collapse"
+        ]
+      }
+    ],
+    "english": [
+      {
+        "neuron": 2317,
+        "z": 30.67,
+        "cat": "english",
+        "top1_id": 82,
+        "top5_ids": [
+          82,
+          4552,
+          91246,
+          25871,
+          79307
+        ],
+        "top5": [
+          "s",
+          "ы",
+          "sand",
+          "ة",
+          "sing"
+        ],
+        "suppress3": [
+          "etheless",
+          ".Debugf",
+          "와"
+        ]
+      },
+      {
+        "neuron": 3372,
+        "z": 29.01,
+        "cat": "english",
+        "top1_id": 1741,
+        "top5_ids": [
+          1741,
+          20805,
+          15132,
+          26094,
+          20706
+        ],
+        "top5": [
+          " such",
+          "such",
+          " Such",
+          " SUCH",
+          "Such"
+        ],
+        "suppress3": [
+          "indsay",
+          "所在地",
+          "&R"
+        ]
+      },
+      {
+        "neuron": 666,
+        "z": 28.01,
+        "cat": "english",
+        "top1_id": 773,
+        "top5_ids": [
+          773,
+          704,
+          4416,
+          2055,
+          99999
+        ],
+        "top5": [
+          " so",
+          "so",
+          "So",
+          " So",
+          "所以"
+        ],
+        "suppress3": [
+          "摇了摇头",
+          "тек",
+          "elden"
+        ]
+      },
+      {
+        "neuron": 3098,
+        "z": 27.92,
+        "cat": "english",
+        "top1_id": 398,
+        "top5_ids": [
+          398,
+          8932,
+          974,
+          60392,
+          22891
+        ],
+        "top5": [
+          "ly",
+          "LY",
+          "ely",
+          "lys",
+          "nya"
+        ],
+        "suppress3": [
+          "exists",
+          "ARCHAR",
+          "酲"
+        ]
+      },
+      {
+        "neuron": 3208,
+        "z": 27.3,
+        "cat": "english",
+        "top1_id": 1142,
+        "top5_ids": [
+          1142,
+          5638,
+          11538,
+          5048,
+          4207
+        ],
+        "top5": [
+          " case",
+          "case",
+          " Case",
+          " cases",
+          "Case"
+        ],
+        "suppress3": [
+          "ritable",
+          " onCreateOptionsMenu",
+          "др"
+        ]
+      },
+      {
+        "neuron": 1460,
+        "z": 27.1,
+        "cat": "english",
+        "top1_id": 1221,
+        "top5_ids": [
+          1221,
+          3391,
+          5005,
+          12209,
+          24117
+        ],
+        "top5": [
+          " then",
+          "then",
+          " Then",
+          "Then",
+          " THEN"
+        ],
+        "suppress3": [
+          "stances",
+          "cluding",
+          "stance"
+        ]
+      }
+    ],
+    "code_sym": [
+      {
+        "neuron": 4642,
+        "z": 24.17,
+        "cat": "code_sym",
+        "top1_id": 470,
+        "top5_ids": [
+          470,
+          689,
+          31526,
+          4675,
+          3411
+        ],
+        "top5": [
+          " return",
+          "return",
+          "返回",
+          " returns",
+          " Return"
+        ],
+        "suppress3": [
+          "imdi",
+          "atar",
+          "elta"
+        ]
+      },
+      {
+        "neuron": 2313,
+        "z": 23.32,
+        "cat": "code_sym",
+        "top1_id": 27442,
+        "top5_ids": [
+          27442,
+          1459,
+          2768,
+          3501,
+          5126
+        ],
+        "top5": [
+          "点",
+          " point",
+          "point",
+          " points",
+          " Point"
+        ],
+        "suppress3": [
+          "vertis",
+          " Sawyer",
+          ".getContentPane"
+        ]
+      },
+      {
+        "neuron": 533,
+        "z": 23.06,
+        "cat": "code_sym",
+        "top1_id": 1119,
+        "top5_ids": [
+          1119,
+          18122,
+          26591,
+          31645,
+          45514
+        ],
+        "top5": [
+          " into",
+          "into",
+          "Into",
+          " Into",
+          "_into"
+        ],
+        "suppress3": [
+          "Wunused",
+          "顶",
+          "owers"
+        ]
+      },
+      {
+        "neuron": 74,
+        "z": 21.34,
+        "cat": "code_sym",
+        "top1_id": 100166,
+        "top5_ids": [
+          100166,
+          5944,
+          2036,
+          7837,
+          1235
+        ],
+        "top5": [
+          "结构",
+          " structure",
+          " struct",
+          "structure",
+          "struct"
+        ],
+        "suppress3": [
+          "paralleled",
+          "bons",
+          "两个维护"
+        ]
+      },
+      {
+        "neuron": 3930,
+        "z": 20.04,
+        "cat": "code_sym",
+        "top1_id": 4269,
+        "top5_ids": [
+          4269,
+          4027,
+          9203,
+          3027,
+          23045
+        ],
+        "top5": [
+          " stream",
+          "stream",
+          " Stream",
+          "Stream",
+          " streams"
+        ],
+        "suppress3": [
+          "镗",
+          "矮",
+          ".AddDays"
+        ]
+      },
+      {
+        "neuron": 3723,
+        "z": 19.98,
+        "cat": "code_sym",
+        "top1_id": 495,
+        "top5_ids": [
+          495,
+          607,
+          4199,
+          9528,
+          2580
+        ],
+        "top5": [
+          "str",
+          " str",
+          "(str",
+          ".str",
+          "Str"
+        ],
+        "suppress3": [
+          "黛",
+          "窠",
+          "ulses"
+        ]
+      }
+    ],
+    "punct_sym": [
+      {
+        "neuron": 119,
+        "z": 24.74,
+        "cat": "punct_sym",
+        "top1_id": 2130,
+        "top5_ids": [
+          2130,
+          1304,
+          30743,
+          32671,
+          3979
+        ],
+        "top5": [
+          "____",
+          " __",
+          " ____",
+          " ______",
+          "________"
+        ],
+        "suppress3": [
+          "ês",
+          "änge",
+          "わかる"
+        ]
+      },
+      {
+        "neuron": 4182,
+        "z": 24.19,
+        "cat": "punct_sym",
+        "top1_id": 334,
+        "top5_ids": [
+          334,
+          3070,
+          1019,
+          32295,
+          97219
+        ],
+        "top5": [
+          "**",
+          " **",
+          "**\\n",
+          ")**",
+          "**,"
+        ],
+        "suppress3": [
+          "彧",
+          "ул",
+          "AWN"
+        ]
+      },
+      {
+        "neuron": 764,
+        "z": 23.43,
+        "cat": "punct_sym",
+        "top1_id": 198,
+        "top5_ids": [
+          198,
+          271,
+          26809,
+          319,
+          345
+        ],
+        "top5": [
+          "\\n",
+          "\\n\\n",
+          "\\n \\n",
+          "\\r\\n",
+          ",\\n"
+        ],
+        "suppress3": [
+          ".\\\"",
+          "\\\":",
+          "\\tstrncpy"
+        ]
+      },
+      {
+        "neuron": 2082,
+        "z": 22.96,
+        "cat": "punct_sym",
+        "top1_id": 1365,
+        "top5_ids": [
+          1365,
+          52413,
+          4142,
+          142733,
+          1177
+        ],
+        "top5": [
+          " –",
+          "––",
+          "–",
+          "――",
+          " --"
+        ],
+        "suppress3": [
+          " \"\"\".",
+          "<strong",
+          "&nbsp"
+        ]
+      },
+      {
+        "neuron": 2710,
+        "z": 22.72,
+        "cat": "punct_sym",
+        "top1_id": 220,
+        "top5_ids": [
+          220,
+          262,
+          256,
+          414,
+          257
+        ],
+        "top5": [
+          " ",
+          "   ",
+          "  ",
+          "     ",
+          "    "
+        ],
+        "suppress3": [
+          " verdienen",
+          "頂き",
+          "ɫ"
+        ]
+      },
+      {
+        "neuron": 2674,
+        "z": 22.59,
+        "cat": "punct_sym",
+        "top1_id": 4102,
+        "top5_ids": [
+          4102,
+          9238,
+          45393,
+          45449,
+          19070
+        ],
+        "top5": [
+          " ",
+          "  ",
+          "   ",
+          "        ",
+          "    "
+        ],
+        "suppress3": [
+          "\\n   \\n",
+          " \\n\\t\\n",
+          " \\n\\t\\t\\n"
+        ]
+      }
+    ],
+    "digit_math": [
+      {
+        "neuron": 2179,
+        "z": 24.63,
+        "cat": "digit_math",
+        "top1_id": 481,
+        "top5_ids": [
+          481,
+          1365,
+          18221,
+          21974,
+          24196
+        ],
+        "top5": [
+          " -",
+          " –",
+          " -\\n",
+          " -\\n\\n",
+          " −"
+        ],
+        "suppress3": [
+          "acaktır",
+          "��이",
+          "겟"
+        ]
+      },
+      {
+        "neuron": 276,
+        "z": 24.14,
+        "cat": "digit_math",
+        "top1_id": 17,
+        "top5_ids": [
+          17,
+          18,
+          19,
+          16,
+          21
+        ],
+        "top5": [
+          "2",
+          "3",
+          "4",
+          "1",
+          "6"
+        ],
+        "suppress3": [
+          "◀",
+          "Ŷ",
+          "ℜ"
+        ]
+      },
+      {
+        "neuron": 3706,
+        "z": 23.8,
+        "cat": "digit_math",
+        "top1_id": 9338,
+        "top5_ids": [
+          9338,
+          2146,
+          30801,
+          1112,
+          12236
+        ],
+        "top5": [
+          "...\\n",
+          "...\\n\\n",
+          "...\\",
+          "...",
+          " ...\\n"
+        ],
+        "suppress3": [
+          "ritt",
+          "')['",
+          " unterstützt"
+        ]
+      },
+      {
+        "neuron": 3150,
+        "z": 21.93,
+        "cat": "digit_math",
+        "top1_id": 11,
+        "top5_ids": [
+          11,
+          3837,
+          96050,
+          38225,
+          68785
+        ],
+        "top5": [
+          ",",
+          "，",
+          "，在",
+          ",...\\n\\n",
+          "،"
+        ],
+        "suppress3": [
+          "\"),\"",
+          "'),'",
+          "🙂"
+        ]
+      },
+      {
+        "neuron": 1229,
+        "z": 19.49,
+        "cat": "digit_math",
+        "top1_id": 220,
+        "top5_ids": [
+          220,
+          16,
+          17,
+          18,
+          19
+        ],
+        "top5": [
+          " ",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "suppress3": [
+          "≺",
+          "⊖",
+          "?>/"
+        ]
+      },
+      {
+        "neuron": 4180,
+        "z": 19.47,
+        "cat": "digit_math",
+        "top1_id": 17,
+        "top5_ids": [
+          17,
+          18,
+          16,
+          15,
+          20
+        ],
+        "top5": [
+          "2",
+          "3",
+          "1",
+          "0",
+          "5"
+        ],
+        "suppress3": [
+          "⌒",
+          "∖",
+          "行銷"
+        ]
+      }
+    ]
+  },
+  "tuned_lens_24layers": [
+    {
+      "layer": 0,
+      "raw_kl": 80.544,
+      "tuned_kl": 9.761,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.0563,
+      "raw_top5": 0.0423,
+      "tuned_top5": 0.0845
+    },
+    {
+      "layer": 1,
+      "raw_kl": 12.375,
+      "tuned_kl": 6.28,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.0704,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.2394
+    },
+    {
+      "layer": 2,
+      "raw_kl": 12.812,
+      "tuned_kl": 5.593,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.0986,
+      "raw_top5": 0.0,
+      "tuned_top5": 0.2958
+    },
+    {
+      "layer": 3,
+      "raw_kl": 13.495,
+      "tuned_kl": 5.158,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.1268,
+      "raw_top5": 0.0,
+      "tuned_top5": 0.3099
+    },
+    {
+      "layer": 4,
+      "raw_kl": 13.262,
+      "tuned_kl": 5.253,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.0986,
+      "raw_top5": 0.0,
+      "tuned_top5": 0.3239
+    },
+    {
+      "layer": 5,
+      "raw_kl": 13.618,
+      "tuned_kl": 4.949,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.1408,
+      "raw_top5": 0.0,
+      "tuned_top5": 0.338
+    },
+    {
+      "layer": 6,
+      "raw_kl": 13.442,
+      "tuned_kl": 4.681,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.1408,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.3239
+    },
+    {
+      "layer": 7,
+      "raw_kl": 13.527,
+      "tuned_kl": 4.559,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.169,
+      "raw_top5": 0.0282,
+      "tuned_top5": 0.3521
+    },
+    {
+      "layer": 8,
+      "raw_kl": 13.539,
+      "tuned_kl": 4.329,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.1408,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.3239
+    },
+    {
+      "layer": 9,
+      "raw_kl": 13.885,
+      "tuned_kl": 4.075,
+      "raw_top1": 0.0,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.3099
+    },
+    {
+      "layer": 10,
+      "raw_kl": 13.173,
+      "tuned_kl": 4.103,
+      "raw_top1": 0.0141,
+      "tuned_top1": 0.1408,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.338
+    },
+    {
+      "layer": 11,
+      "raw_kl": 12.265,
+      "tuned_kl": 4.046,
+      "raw_top1": 0.0141,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0141,
+      "tuned_top5": 0.3803
+    },
+    {
+      "layer": 12,
+      "raw_kl": 12.318,
+      "tuned_kl": 3.987,
+      "raw_top1": 0.0141,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0282,
+      "tuned_top5": 0.3662
+    },
+    {
+      "layer": 13,
+      "raw_kl": 11.605,
+      "tuned_kl": 3.822,
+      "raw_top1": 0.0141,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0282,
+      "tuned_top5": 0.3099
+    },
+    {
+      "layer": 14,
+      "raw_kl": 11.466,
+      "tuned_kl": 3.84,
+      "raw_top1": 0.0282,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0423,
+      "tuned_top5": 0.3944
+    },
+    {
+      "layer": 15,
+      "raw_kl": 11.395,
+      "tuned_kl": 3.611,
+      "raw_top1": 0.0282,
+      "tuned_top1": 0.1972,
+      "raw_top5": 0.0282,
+      "tuned_top5": 0.3944
+    },
+    {
+      "layer": 16,
+      "raw_kl": 10.91,
+      "tuned_kl": 3.381,
+      "raw_top1": 0.0141,
+      "tuned_top1": 0.1549,
+      "raw_top5": 0.0704,
+      "tuned_top5": 0.4085
+    },
+    {
+      "layer": 17,
+      "raw_kl": 8.869,
+      "tuned_kl": 3.197,
+      "raw_top1": 0.0282,
+      "tuned_top1": 0.2113,
+      "raw_top5": 0.0845,
+      "tuned_top5": 0.4648
+    },
+    {
+      "layer": 18,
+      "raw_kl": 8.592,
+      "tuned_kl": 3.108,
+      "raw_top1": 0.0423,
+      "tuned_top1": 0.1972,
+      "raw_top5": 0.0986,
+      "tuned_top5": 0.4366
+    },
+    {
+      "layer": 19,
+      "raw_kl": 7.75,
+      "tuned_kl": 2.857,
+      "raw_top1": 0.1127,
+      "tuned_top1": 0.2676,
+      "raw_top5": 0.169,
+      "tuned_top5": 0.5211
+    },
+    {
+      "layer": 20,
+      "raw_kl": 6.621,
+      "tuned_kl": 2.375,
+      "raw_top1": 0.1831,
+      "tuned_top1": 0.338,
+      "raw_top5": 0.3099,
+      "tuned_top5": 0.5634
+    },
+    {
+      "layer": 21,
+      "raw_kl": 5.301,
+      "tuned_kl": 2.088,
+      "raw_top1": 0.2958,
+      "tuned_top1": 0.3662,
+      "raw_top5": 0.3803,
+      "tuned_top5": 0.6056
+    },
+    {
+      "layer": 22,
+      "raw_kl": 4.028,
+      "tuned_kl": 1.691,
+      "raw_top1": 0.3239,
+      "tuned_top1": 0.3944,
+      "raw_top5": 0.507,
+      "tuned_top5": 0.6479
+    },
+    {
+      "layer": 23,
+      "raw_kl": 2.071,
+      "tuned_kl": 1.426,
+      "raw_top1": 0.5211,
+      "tuned_top1": 0.4507,
+      "raw_top5": 0.6901,
+      "tuned_top5": 0.6901
+    },
+    {
+      "layer": 24,
+      "raw_kl": 0.521,
+      "tuned_kl": 0.521,
+      "raw_top1": 0.5634,
+      "tuned_top1": 0.5634,
+      "raw_top5": 0.8873,
+      "tuned_top5": 0.8873
+    }
+  ],
+  "mean_raw_kl": 13.619,
+  "mean_tuned_kl": 4.09,
+  "thought_trace_ar": {
+    "prompt": "عاصمة المملكة العربية السعودية هي",
+    "steps": [
+      {
+        "layer": 0,
+        "raw_word": " هي",
+        "raw_prob": 1.0,
+        "tuned_word": " ",
+        "tuned_prob": 0.44
+      },
+      {
+        "layer": 4,
+        "raw_word": "conds",
+        "raw_prob": 0.097,
+        "tuned_word": " م",
+        "tuned_prob": 0.094
+      },
+      {
+        "layer": 8,
+        "raw_word": "builders",
+        "raw_prob": 0.039,
+        "tuned_word": " م",
+        "tuned_prob": 0.089
+      },
+      {
+        "layer": 12,
+        "raw_word": "earer",
+        "raw_prob": 0.29,
+        "tuned_word": " م",
+        "tuned_prob": 0.092
+      },
+      {
+        "layer": 16,
+        "raw_word": " hypoc",
+        "raw_prob": 0.07,
+        "tuned_word": " م",
+        "tuned_prob": 0.098
+      },
+      {
+        "layer": 18,
+        "raw_word": "ичес",
+        "raw_prob": 0.044,
+        "tuned_word": " م",
+        "tuned_prob": 0.093
+      },
+      {
+        "layer": 20,
+        "raw_word": "(IDC",
+        "raw_prob": 0.263,
+        "tuned_word": " م",
+        "tuned_prob": 0.105
+      },
+      {
+        "layer": 22,
+        "raw_word": ",www",
+        "raw_prob": 0.086,
+        "tuned_word": " م",
+        "tuned_prob": 0.093
+      },
+      {
+        "layer": 24,
+        "raw_word": " ع",
+        "raw_prob": 0.092,
+        "tuned_word": " ع",
+        "tuned_prob": 0.092
+      }
+    ]
+  },
+  "causal_verification": {
+    "n_tested": 16,
+    "hit1": 1.0,
+    "hit5": 1.0,
+    "hit10": 1.0,
+    "rows": [
+      {
+        "neuron": "L23N2382",
+        "cat": "arabic",
+        "static_pred": [
+          " وأشار",
+          "iband",
+          " وأوضح"
+        ],
+        "live_actual": [
+          " وأشار",
+          "iband",
+          " وأوضح"
+        ],
+        "logit_lift": 1.08,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N3490",
+        "cat": "arabic",
+        "static_pred": [
+          "قدير",
+          ".@",
+          "=\"{!!"
+        ],
+        "live_actual": [
+          "قدير",
+          ".@",
+          "=\"{!!"
+        ],
+        "logit_lift": 0.94,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0187",
+        "cat": "arabic",
+        "static_pred": [
+          "='\".$_",
+          " ساعة",
+          "مقالات"
+        ],
+        "live_actual": [
+          "='\".$_",
+          " ساعة",
+          "小编一起"
+        ],
+        "logit_lift": 0.78,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0473",
+        "cat": "arabic",
+        "static_pred": [
+          "ableViewController",
+          "兮",
+          "捞"
+        ],
+        "live_actual": [
+          "ableViewController",
+          "兮",
+          "捞"
+        ],
+        "logit_lift": 0.89,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N2317",
+        "cat": "english",
+        "static_pred": [
+          "s",
+          "ы",
+          "sand"
+        ],
+        "live_actual": [
+          "s",
+          "ы",
+          "sand"
+        ],
+        "logit_lift": 4.05,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N3372",
+        "cat": "english",
+        "static_pred": [
+          " such",
+          "such",
+          " Such"
+        ],
+        "live_actual": [
+          " such",
+          "such",
+          " Such"
+        ],
+        "logit_lift": 2.87,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0666",
+        "cat": "english",
+        "static_pred": [
+          " so",
+          "so",
+          "So"
+        ],
+        "live_actual": [
+          " so",
+          "so",
+          "So"
+        ],
+        "logit_lift": 2.71,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N3098",
+        "cat": "english",
+        "static_pred": [
+          "ly",
+          "LY",
+          "ely"
+        ],
+        "live_actual": [
+          "ly",
+          "LY",
+          "ely"
+        ],
+        "logit_lift": 3.66,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N4642",
+        "cat": "code_sym",
+        "static_pred": [
+          " return",
+          "return",
+          "返回"
+        ],
+        "live_actual": [
+          " return",
+          "return",
+          "返回"
+        ],
+        "logit_lift": 3.29,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N2313",
+        "cat": "code_sym",
+        "static_pred": [
+          "点",
+          " point",
+          "point"
+        ],
+        "live_actual": [
+          "点",
+          " point",
+          "point"
+        ],
+        "logit_lift": 2.55,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0533",
+        "cat": "code_sym",
+        "static_pred": [
+          " into",
+          "into",
+          "Into"
+        ],
+        "live_actual": [
+          " into",
+          "into",
+          "Into"
+        ],
+        "logit_lift": 2.99,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0074",
+        "cat": "code_sym",
+        "static_pred": [
+          "结构",
+          " structure",
+          " struct"
+        ],
+        "live_actual": [
+          "结构",
+          " structure",
+          " struct"
+        ],
+        "logit_lift": 2.94,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0119",
+        "cat": "punct_sym",
+        "static_pred": [
+          "____",
+          " __",
+          " ____"
+        ],
+        "live_actual": [
+          "____",
+          " __",
+          " ____"
+        ],
+        "logit_lift": 2.24,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N4182",
+        "cat": "punct_sym",
+        "static_pred": [
+          "**",
+          " **",
+          "**\\n"
+        ],
+        "live_actual": [
+          "**",
+          " **",
+          "**\\n"
+        ],
+        "logit_lift": 2.67,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N0764",
+        "cat": "punct_sym",
+        "static_pred": [
+          "\\n",
+          "\\n\\n",
+          "\\n \\n"
+        ],
+        "live_actual": [
+          "\\n",
+          "\\n \\n",
+          "\\n\\n"
+        ],
+        "logit_lift": 2.55,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      },
+      {
+        "neuron": "L23N2082",
+        "cat": "punct_sym",
+        "static_pred": [
+          " –",
+          "––",
+          "–"
+        ],
+        "live_actual": [
+          " –",
+          "––",
+          "–"
+        ],
+        "logit_lift": 2.6,
+        "hit1": true,
+        "hit5": true,
+        "hit10": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "npar": 1182240,
+ "vocab": 512,
+ "corpus_chars": 351862,
+ "train_tokens": 160068,
+ "val_tokens": 14254,
+ "final": {
+  "train_loss": 3.049960454305013,
+  "train_acc": 0.2902405753968254,
+  "val_loss": 3.7010579903920493,
+  "val_acc": 0.18954613095238096
+ },
+ "elapsed_s": 497.5
+}

@@ -1,0 +1,83 @@
+{
+  "stage": "Stage 3 — Qwen2.5-0.5B (494M params)",
+  "params": 494032768,
+  "elapsed_sec": 66.6,
+  "domain_dna": {
+    "python_code": {
+      "mean_ppl": 1.51,
+      "ppls": [
+        1.19,
+        1.84
+      ]
+    },
+    "english_wiki": {
+      "mean_ppl": 4.8,
+      "ppls": [
+        3.34,
+        6.26
+      ]
+    },
+    "threejs_3d": {
+      "mean_ppl": 1.9,
+      "ppls": [
+        1.5,
+        2.3
+      ]
+    },
+    "arabic_msa_wiki": {
+      "mean_ppl": 8.47,
+      "ppls": [
+        11.46,
+        5.48
+      ]
+    },
+    "saudi_colloquial": {
+      "mean_ppl": 223.07,
+      "ppls": [
+        284.1,
+        162.04
+      ]
+    },
+    "random_words": {
+      "mean_ppl": 1869.28,
+      "ppls": [
+        56.99,
+        3681.58
+      ]
+    }
+  },
+  "mia_canonical_vs_fresh": {
+    "LOSS-MIA": {
+      "auc": 1.0,
+      "tpr5": 1.0,
+      "tpr10": 1.0
+    },
+    "Zlib-Norm (Carlini)": {
+      "auc": 1.0,
+      "tpr5": 1.0,
+      "tpr10": 1.0
+    },
+    "Min-20% Prob (Shi 24)": {
+      "auc": 0.97,
+      "tpr5": 0.9,
+      "tpr10": 0.9
+    },
+    "Min-K%++ (Zhang 25)": {
+      "auc": 0.85,
+      "tpr5": 0.8,
+      "tpr10": 0.8
+    }
+  },
+  "mean_seen_ppl": 7.857057287038613,
+  "mean_unseen_ppl": 188.36023200766664,
+  "verbatim": {
+    "seen": {
+      "exact_8tok_rate": 0.0,
+      "mean_lcp_ratio": 0.14166666666666666
+    },
+    "unseen": {
+      "exact_8tok_rate": 0.0,
+      "mean_lcp_ratio": 0.041666666666666664
+    }
+  }
+}

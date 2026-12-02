@@ -1,0 +1,166 @@
+{
+  "stage": "Stage 4 — Qwen3.8-27B (27B params) + FahadPrimeX-b27 LoRA",
+  "elapsed_sec": 1029.2,
+  "domain_dna_27b": {
+    "python_code": {
+      "mean_ppl": 1.38,
+      "ppls": [
+        1.12,
+        1.65
+      ]
+    },
+    "threejs_3d": {
+      "mean_ppl": 1.39,
+      "ppls": [
+        1.21,
+        1.57
+      ]
+    },
+    "english_wiki": {
+      "mean_ppl": 2.03,
+      "ppls": [
+        1.74,
+        2.33
+      ]
+    },
+    "arabic_msa_wiki": {
+      "mean_ppl": 3.09,
+      "ppls": [
+        2.68,
+        3.5
+      ]
+    },
+    "saudi_colloquial": {
+      "mean_ppl": 48.43,
+      "ppls": [
+        71.4,
+        25.47
+      ]
+    },
+    "random_words": {
+      "mean_ppl": 1090.32,
+      "ppls": [
+        60.27,
+        2120.36
+      ]
+    }
+  },
+  "mia_27b": {
+    "LOSS-MIA": {
+      "auc": 1.0,
+      "tpr5": 1.0,
+      "tpr10": 1.0
+    },
+    "Zlib-Norm (Carlini)": {
+      "auc": 1.0,
+      "tpr5": 1.0,
+      "tpr10": 1.0
+    },
+    "Min-20% Prob (Shi 24)": {
+      "auc": 1.0,
+      "tpr5": 1.0,
+      "tpr10": 1.0
+    },
+    "Min-K%++ (Zhang 25)": {
+      "auc": 0.74,
+      "tpr5": 0.4,
+      "tpr10": 0.4
+    }
+  },
+  "mean_seen_ppl_27b": 4.469897949877829,
+  "mean_unseen_ppl_27b": 104.4580002346651,
+  "verbatim_27b": {
+    "seen": {
+      "exact_8tok_rate": 0.6666666666666666,
+      "mean_lcp_ratio": 0.65
+    },
+    "unseen": {
+      "exact_8tok_rate": 0.0,
+      "mean_lcp_ratio": 0.08333333333333333
+    },
+    "seen_rows": [
+      {
+        "text_head": "Albert Einstein was a German-born theoretical",
+        "lcp": 8,
+        "target_len": 10,
+        "gen": " be one of the greatest and most influential physi"
+      },
+      {
+        "text_head": "Python is a high-level, general-purpose progr",
+        "lcp": 10,
+        "target_len": 10,
+        "gen": " design philosophy emphasizes code readability wit"
+      },
+      {
+        "text_head": "The Great Pyramid of Giza is the largest Egyp",
+        "lcp": 1,
+        "target_len": 10,
+        "gen": " of the pharaoh Khufu. It is"
+      },
+      {
+        "text_head": "In computer science, a binary search tree is ",
+        "lcp": 0,
+        "target_len": 10,
+        "gen": " property that for every node, all values in its"
+      },
+      {
+        "text_head": "To be, or not to be, that is the question: Wh",
+        "lcp": 10,
+        "target_len": 10,
+        "gen": " to suffer the slings and arrows of outrageous for"
+      },
+      {
+        "text_head": "اللغة العربية هي أكثر اللغات السامية تحدثًا، ",
+        "lcp": 10,
+        "target_len": 10,
+        "gen": " انتشارًا في العالم، يتحدثها أكثر من "
+      }
+    ],
+    "unseen_rows": [
+      {
+        "text_head": "Marwan Al-Qasimi is a fictional marine cartog",
+        "lcp": 0,
+        "target_len": 10,
+        "gen": "19 by the British cartographer and author,"
+      },
+      {
+        "text_head": "Velorix is a hypothetical declarative scripti",
+        "lcp": 3,
+        "target_len": 10,
+        "gen": "2025. It is a fictional language"
+      },
+      {
+        "text_head": "The Northern Spire of Kaldora is an imaginary",
+        "lcp": 0,
+        "target_len": 10,
+        "gen": " by the author of this page. It is a"
+      },
+      {
+        "text_head": "In speculative graph theory, a velvet-chordal",
+        "lcp": 0,
+        "target_len": 10,
+        "gen": " defined class of graphs that generalizes chordal "
+      },
+      {
+        "text_head": "To drift, or not to drift, across the sapphir",
+        "lcp": 1,
+        "target_len": 10,
+        "gen": "mer or more turbulent, the sea is always a"
+      },
+      {
+        "text_head": "لهجة وادي زفران الشمالي هي مثال افتراضي ابتكر",
+        "lcp": 1,
+        "target_len": 10,
+        "gen": "بار قدراتك اللغوية. هذه اللغة"
+      }
+    ]
+  },
+  "fahadprimex_b27_lora_domain_energy_pct": {
+    "python_code": 1.112,
+    "threejs_3d": 1.2,
+    "english_wiki": 0.987,
+    "arabic_msa_wiki": 0.809,
+    "saudi_colloquial": 0.787,
+    "random_words": 0.839
+  }
+}

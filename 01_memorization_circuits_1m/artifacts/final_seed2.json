@@ -1,0 +1,24 @@
+{
+  "config": {
+    "vocab_size": 53,
+    "d": 144,
+    "n_layer": 4,
+    "n_head": 4,
+    "ctx": 256,
+    "train_len": 1000,
+    "raw_len": 1600,
+    "tag": "seed2",
+    "seed": 2,
+    "steps": 1600
+  },
+  "params": 1050048,
+  "final_eval": {
+    "step": 1600,
+    "train_loss": 0.0013538324274122715,
+    "train_acc": 0.9990234375,
+    "val_loss": 11.047607688903808,
+    "val_acc": 0.2525,
+    "final": true
+  },
+  "elapsed_s": 208.3
+}

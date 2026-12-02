@@ -1,0 +1,291 @@
+{
+ "sources": {
+  "full": 0.9990234375,
+  "no_tok_emb": 0.2880859375,
+  "no_pos_emb": 0.330078125,
+  "no_both": 0.0400390625,
+  "random_tokens": 0.1591796875,
+  "shuffled_tokens": 0.2275390625
+ },
+ "context_probe": {
+  "lags": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "flip_rate": [
+   0.03125,
+   0.03125,
+   0.078125,
+   0.09375,
+   0.0625,
+   0.078125,
+   0.0,
+   0.0
+  ],
+  "kl": [
+   0.5882210087136356,
+   0.5078343076715353,
+   1.351961650288654,
+   1.4777819414010602,
+   0.9865646388780828,
+   0.820734625812861,
+   5.400133278477687e-09,
+   1.8032144451663595e-08
+  ]
+ },
+ "attribution": {
+  "components": [
+   {
+    "component": "tok",
+    "mean_contrib": -0.00034904852509498596,
+    "mean_abs": 0.015197642147541046,
+    "flip_rate": 0.0,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "pos",
+    "mean_contrib": 0.0011098617687821388,
+    "mean_abs": 0.020566005259752274,
+    "flip_rate": 0.0,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "attn0",
+    "mean_contrib": -0.022687047719955444,
+    "mean_abs": 0.02483987808227539,
+    "flip_rate": 0.001953125,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "mlp0",
+    "mean_contrib": 0.6074596643447876,
+    "mean_abs": 0.6874532699584961,
+    "flip_rate": 0.0029296875,
+    "dominates_positions": 0.0234375
+   },
+   {
+    "component": "attn1",
+    "mean_contrib": -0.12760330736637115,
+    "mean_abs": 0.1370571106672287,
+    "flip_rate": 0.001953125,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "mlp1",
+    "mean_contrib": 0.6248886585235596,
+    "mean_abs": 0.6526687145233154,
+    "flip_rate": 0.0,
+    "dominates_positions": 0.0166015625
+   },
+   {
+    "component": "attn2",
+    "mean_contrib": -0.09650237113237381,
+    "mean_abs": 0.21363775432109833,
+    "flip_rate": 0.001953125,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "mlp2",
+    "mean_contrib": 0.8283789157867432,
+    "mean_abs": 0.8476491570472717,
+    "flip_rate": 0.0,
+    "dominates_positions": 0.0595703125
+   },
+   {
+    "component": "attn3",
+    "mean_contrib": 0.27505046129226685,
+    "mean_abs": 0.33302009105682373,
+    "flip_rate": 0.001953125,
+    "dominates_positions": 0.0
+   },
+   {
+    "component": "mlp3",
+    "mean_contrib": 2.8450820446014404,
+    "mean_abs": 2.853087902069092,
+    "flip_rate": 0.0,
+    "dominates_positions": 0.900390625
+   }
+  ],
+  "dominance": {
+   "tok": 0.0,
+   "pos": 0.0,
+   "attn0": 0.0,
+   "mlp0": 0.0234375,
+   "attn1": 0.0,
+   "mlp1": 0.0166015625,
+   "attn2": 0.0,
+   "mlp2": 0.0595703125,
+   "attn3": 0.0,
+   "mlp3": 0.900390625
+  }
+ },
+ "neuron_sweep": {
+  "n_neurons": 2304,
+  "neurons_with_effect": 19,
+  "top": [
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 558
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 548
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 544
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 518
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 503
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 451
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 450
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 422
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 369
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 332
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 329
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 278
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 214
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 181
+   },
+   {
+    "flips": 2,
+    "layer": 3,
+    "neuron": 150
+   }
+  ],
+  "per_layer": [
+   {
+    "layer": 0,
+    "n": 576,
+    "max_flips": 0,
+    "any_effect": 0,
+    "flip_hist": [
+     576,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "layer": 1,
+    "n": 576,
+    "max_flips": 0,
+    "any_effect": 0,
+    "flip_hist": [
+     576,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "layer": 2,
+    "n": 576,
+    "max_flips": 0,
+    "any_effect": 0,
+    "flip_hist": [
+     576,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "layer": 3,
+    "n": 576,
+    "max_flips": 2,
+    "any_effect": 19,
+    "flip_hist": [
+     557,
+     0,
+     19,
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "positions_with_zero_neuron_effect": 1022,
+  "positions_total": 1024
+ },
+ "minimal_edit": {
+  "neuron": "L3#558",
+  "flips": 2,
+  "samples": [
+   {
+    "window": 1,
+    "pos": 0,
+    "context": "والسنغال وإرت",
+    "true_next": "ر",
+    "pred_before": "خ",
+    "pred_after": "ر"
+   },
+   {
+    "window": 2,
+    "pos": 0,
+    "context": "حيث عدد المست",
+    "true_next": "خ",
+    "pred_before": "خ",
+    "pred_after": "ر"
+   }
+  ]
+ }
+}

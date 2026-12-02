@@ -1,0 +1,10 @@
+torch
+numpy
+scipy
+scikit-learn
+matplotlib
+transformers
+safetensors
+gguf
+arabic-reshaper
+python-bidi

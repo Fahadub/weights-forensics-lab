@@ -1,0 +1,60 @@
+{
+ "base": {
+  "val_acc": 0.48712158203125
+ },
+ "probe": [
+  0,
+  120
+ ],
+ "target": "ى",
+ "optimized_prob": 0.9993368983268738,
+ "delta_norm": 3.0839836597442627,
+ "trials": {
+  "alphaedit_p30": {
+   "target_prob": 0.9993364214897156,
+   "val_acc": 0.4830322265625,
+   "flips_all": 712,
+   "flips_conf": 60,
+   "n_conf": 7539,
+   "p": 0.3,
+   "dW_norm": 3.7126705646514893,
+   "denom": 0.6900026202201843
+  },
+  "alphaedit_p50": {
+   "target_prob": 0.9993364214897156,
+   "val_acc": 0.48541259765625,
+   "flips_all": 665,
+   "flips_conf": 80,
+   "n_conf": 7539,
+   "p": 0.5,
+   "dW_norm": 2.289956569671631,
+   "denom": 1.8137156963348389
+  },
+  "alphaedit_p70": {
+   "target_prob": 0.9993364214897156,
+   "val_acc": 0.486328125,
+   "flips_all": 629,
+   "flips_conf": 42,
+   "n_conf": 7539,
+   "p": 0.7,
+   "dW_norm": 1.422608494758606,
+   "denom": 4.699514389038086
+  },
+  "alphaedit_p85": {
+   "target_prob": 0.9993364214897156,
+   "val_acc": 0.48492431640625,
+   "flips_all": 625,
+   "flips_conf": 56,
+   "n_conf": 7539,
+   "p": 0.85,
+   "dW_norm": 1.0093063116073608,
+   "denom": 9.336360931396484
+  }
+ },
+ "tikh_reference": {
+  "target_prob": 0.9933,
+  "val_acc": 0.4851,
+  "flips_conf_pct": 0.25,
+  "source": "memit_alphaedit.py"
+ }
+}

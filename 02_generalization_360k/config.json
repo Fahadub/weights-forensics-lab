@@ -1,0 +1,9 @@
+{
+ "vocab_size": 194,
+ "d": 80,
+ "n_layer": 4,
+ "n_head": 4,
+ "ctx": 256,
+ "train_len": 200000,
+ "val_len": 10000
+}

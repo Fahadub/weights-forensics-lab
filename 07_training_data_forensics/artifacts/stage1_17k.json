@@ -1,0 +1,90 @@
+{
+  "stage": "Stage 1 — 17.7K GlassGPT (17,712 params, 17.9x data/param compression)",
+  "elapsed_sec": 10.1,
+  "domain_fingerprinting": {
+    "in_domain_wiki_msa": {
+      "mean_ppl": 8.08627156083891,
+      "std_ppl": 3.129001902381298,
+      "auc_vs_wiki": 0.5
+    },
+    "saudi_colloquial": {
+      "mean_ppl": 17.292581497725457,
+      "std_ppl": 2.273202654012145,
+      "auc_vs_wiki": 0.9666666666666667
+    },
+    "arabic_poetry": {
+      "mean_ppl": 14.911820855209664,
+      "std_ppl": 3.269125605934116,
+      "auc_vs_wiki": 0.9416666666666667
+    },
+    "modern_tech_chat": {
+      "mean_ppl": 9.711923975930084,
+      "std_ppl": 2.222298160552276,
+      "auc_vs_wiki": 0.7625
+    },
+    "random_arabic_words": {
+      "mean_ppl": 21.32839104807366,
+      "std_ppl": 5.572355585796011,
+      "auc_vs_wiki": 0.9791666666666666
+    }
+  },
+  "blind_samples": [
+    " العام التصيف على الإصراع المعالمات، ومن الفهجات ألى من المستخدم النسبة",
+    "المنات البرياضيات (الجزيء والإفازية <UNK><UNK>. علمان السام وتتخدم المذا وبعض ا",
+    "فصل الموصل الجمع في أو عن أن النوج الجموع وتُطلات والغريات والعربية. وا",
+    "واض أو 20 تنحد يولغن على يتخدم الفيزياء بالعربية أو العربية الاتي النسب"
+  ],
+  "mia_same_distribution": {
+    "LOSS-MIA": {
+      "auc": 0.6042,
+      "tpr_5fpr": 0.0833,
+      "tpr_10fpr": 0.1833
+    },
+    "Zlib-Norm (Carlini)": {
+      "auc": 0.655,
+      "tpr_5fpr": 0.1917,
+      "tpr_10fpr": 0.2333
+    },
+    "Min-20% Prob (Shi 24)": {
+      "auc": 0.5678,
+      "tpr_5fpr": 0.0667,
+      "tpr_10fpr": 0.1
+    },
+    "Min-K%++ (Zhang 25)": {
+      "auc": 0.5702,
+      "tpr_5fpr": 0.05,
+      "tpr_10fpr": 0.0917
+    },
+    "Neighbor Gap (Mattern)": {
+      "auc": 0.5487,
+      "tpr_5fpr": 0.0833,
+      "tpr_10fpr": 0.175
+    },
+    "White-Box GradNorm": {
+      "auc": 0.5726,
+      "tpr_5fpr": 0.15,
+      "tpr_10fpr": 0.2
+    },
+    "Combined Ensemble": {
+      "auc": 0.6044,
+      "tpr_5fpr": 0.0583,
+      "tpr_10fpr": 0.1333
+    }
+  },
+  "mean_train_loss": 1.903111572066943,
+  "mean_val_loss": 1.9725696096817653,
+  "verbatim_extraction": {
+    "train": {
+      "exact_48char_rate": 0.0,
+      "exact_16char_rate": 0.0,
+      "mean_longest_prefix": 1.06,
+      "max_longest_prefix": 6
+    },
+    "val": {
+      "exact_48char_rate": 0.0,
+      "exact_16char_rate": 0.0,
+      "mean_longest_prefix": 0.82,
+      "max_longest_prefix": 4
+    }
+  }
+}

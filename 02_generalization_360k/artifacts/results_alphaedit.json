@@ -1,0 +1,57 @@
+{
+ "base_val_acc": 0.48712158203125,
+ "probe": [
+  0,
+  120
+ ],
+ "target": "ى",
+ "base_target_prob": 0.007294879294931889,
+ "optimized_target_prob": 0.9971175193786621,
+ "delta_norm": 2.686985969543457,
+ "trials": {
+  "single": {
+   "target_prob": 0.9968432188034058,
+   "val_acc": 0.48486328125,
+   "flips_all": 393,
+   "flips_conf": 32,
+   "n": 16384,
+   "n_conf": 7539,
+   "val_acc_delta": -0.00225830078125,
+   "flip_conf_pct": 0.4244594773842685,
+   "flip_all_pct": 2.398681640625
+  },
+  "single_alphaedit": {
+   "target_prob": 0.007295438554137945,
+   "val_acc": 0.48712158203125,
+   "flips_all": 0,
+   "flips_conf": 0,
+   "n": 16384,
+   "n_conf": 7539,
+   "val_acc_delta": 0.0,
+   "flip_conf_pct": 0.0,
+   "flip_all_pct": 0.0
+  },
+  "two_layer": {
+   "target_prob": 0.9932841062545776,
+   "val_acc": 0.485107421875,
+   "flips_all": 439,
+   "flips_conf": 19,
+   "n": 16384,
+   "n_conf": 7539,
+   "val_acc_delta": -0.00201416015625,
+   "flip_conf_pct": 0.2520228146969094,
+   "flip_all_pct": 2.679443359375
+  },
+  "two_layer_alphaedit": {
+   "target_prob": 0.007326844148337841,
+   "val_acc": 0.4871826171875,
+   "flips_all": 1,
+   "flips_conf": 0,
+   "n": 16384,
+   "n_conf": 7539,
+   "val_acc_delta": 6.103515625e-05,
+   "flip_conf_pct": 0.0,
+   "flip_all_pct": 0.006103515625
+  }
+ }
+}

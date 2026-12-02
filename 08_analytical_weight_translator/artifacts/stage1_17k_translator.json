@@ -1,0 +1,1347 @@
+{
+  "stage": "Stage 1 — 17.7K GlassGPT Analytical Weight-to-Char/Symbol Translator",
+  "elapsed_sec": 7.4,
+  "vocab_size": 56,
+  "n_neurons_translated": 192,
+  "category_counts": {
+    "arabic_letter": 127,
+    "punct_sym": 29,
+    "space_ctrl": 11,
+    "digit": 14,
+    "latin": 11
+  },
+  "head_translations": [
+    {
+      "head": "L0H0",
+      "self_copy_rate": 0.018,
+      "top_rules": [
+        "(->a",
+        "(->e",
+        "(->i",
+        "i->ء",
+        "a->ء",
+        "a->e"
+      ]
+    },
+    {
+      "head": "L0H1",
+      "self_copy_rate": 0.036,
+      "top_rules": [
+        "ً->ى",
+        "ظ->a",
+        "ض->a",
+        "ظ->e",
+        "ض->e",
+        "ه->ى"
+      ]
+    },
+    {
+      "head": "L1H0",
+      "self_copy_rate": 0.071,
+      "top_rules": [
+        "ع->1",
+        "ل->a",
+        "ل->1",
+        "ع->0",
+        "ع->a",
+        "ل->0"
+      ]
+    },
+    {
+      "head": "L1H1",
+      "self_copy_rate": 0.0,
+      "top_rules": [
+        "ح->0",
+        "ط->0",
+        "ح->1",
+        "خ->0",
+        "خ->ؤ",
+        "ل->e"
+      ]
+    }
+  ],
+  "tuned_lens": {
+    "L0": {
+      "label": "Embed (قبل الطبقات)",
+      "raw_kl": 726.9789,
+      "raw_top1": 0.0202,
+      "raw_top5": 0.1345,
+      "tuned_kl": 70.3856,
+      "tuned_top1": 0.4835,
+      "tuned_top5": 0.8223
+    },
+    "L1": {
+      "label": "Layer 0 (الطبقة الوسطى)",
+      "raw_kl": 150.0611,
+      "raw_top1": 0.2643,
+      "raw_top5": 0.6499,
+      "tuned_kl": 51.0521,
+      "tuned_top1": 0.5656,
+      "tuned_top5": 0.8639
+    },
+    "L2": {
+      "label": "Layer 1 (النهائي)",
+      "raw_kl": 0.0,
+      "raw_top1": 1.0,
+      "raw_top5": 1.0,
+      "tuned_kl": 0.0,
+      "tuned_top1": 1.0,
+      "tuned_top5": 1.0
+    }
+  },
+  "causal_verification": {
+    "n_neurons_tested": 32,
+    "hit1": 0.9688,
+    "hit3": 1.0,
+    "hit5": 1.0,
+    "random_hit1": 0.0179,
+    "random_hit5": 0.0893,
+    "mean_logit_lift_pred": 4.904,
+    "mean_logit_lift_all": 0.014,
+    "examples": [
+      {
+        "neuron": "L1N15",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          "ة",
+          "م"
+        ],
+        "live_actual_top3": [
+          "ى",
+          "ة",
+          "م"
+        ],
+        "logit_lift": 6.582,
+        "prob_lift_pct": 11.79,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N50",
+        "cat": "space_ctrl",
+        "static_pred_top3": [
+          "[مسافة]",
+          "=",
+          "ب"
+        ],
+        "live_actual_top3": [
+          "[مسافة]",
+          "=",
+          "ب"
+        ],
+        "logit_lift": 4.941,
+        "prob_lift_pct": 48.47,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N81",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          "1",
+          "0"
+        ],
+        "live_actual_top3": [
+          "ى",
+          "0",
+          "1"
+        ],
+        "logit_lift": 7.8,
+        "prob_lift_pct": 29.35,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N37",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          "غ",
+          "ة"
+        ],
+        "live_actual_top3": [
+          "ى",
+          "غ",
+          "1"
+        ],
+        "logit_lift": 6.387,
+        "prob_lift_pct": 14.75,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N23",
+        "cat": "digit",
+        "static_pred_top3": [
+          "1",
+          "a",
+          "i"
+        ],
+        "live_actual_top3": [
+          "1",
+          "a",
+          "i"
+        ],
+        "logit_lift": 6.84,
+        "prob_lift_pct": 1.71,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N05",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          "ي",
+          "."
+        ],
+        "live_actual_top3": [
+          "ى",
+          "=",
+          "."
+        ],
+        "logit_lift": 6.151,
+        "prob_lift_pct": 9.9,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N36",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          ".",
+          "،"
+        ],
+        "live_actual_top3": [
+          "ى",
+          ".",
+          "ؤ"
+        ],
+        "logit_lift": 5.638,
+        "prob_lift_pct": 6.74,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N13",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ى",
+          "ي",
+          "َ"
+        ],
+        "live_actual_top3": [
+          "ى",
+          "ي",
+          "َ"
+        ],
+        "logit_lift": 4.715,
+        "prob_lift_pct": 2.83,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N01",
+        "cat": "digit",
+        "static_pred_top3": [
+          "0",
+          "1",
+          "ؤ"
+        ],
+        "live_actual_top3": [
+          "0",
+          "1",
+          "2"
+        ],
+        "logit_lift": 6.567,
+        "prob_lift_pct": 1.31,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N58",
+        "cat": "punct_sym",
+        "static_pred_top3": [
+          "=",
+          "a",
+          "1"
+        ],
+        "live_actual_top3": [
+          "=",
+          "a",
+          "1"
+        ],
+        "logit_lift": 6.857,
+        "prob_lift_pct": 8.81,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N08",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ي",
+          "<UNK>",
+          "ج"
+        ],
+        "live_actual_top3": [
+          "ي",
+          "<UNK>",
+          "ج"
+        ],
+        "logit_lift": 4.385,
+        "prob_lift_pct": 56.46,
+        "hit1": true,
+        "hit3": true
+      },
+      {
+        "neuron": "L1N76",
+        "cat": "arabic_letter",
+        "static_pred_top3": [
+          "ا",
+          "ت",
+          ")"
+        ],
+        "live_actual_top3": [
+          "ا",
+          ")",
+          "."
+        ],
+        "logit_lift": 3.313,
+        "prob_lift_pct": 52.19,
+        "hit1": true,
+        "hit3": true
+      }
+    ]
+  },
+  "top_neurons_dictionary": [
+    {
+      "layer": 1,
+      "neuron": 15,
+      "norm": 0.45832574367523193,
+      "sharpness_z": 3.823202610015869,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "=",
+        "[مسافة]",
+        "(",
+        "ل"
+      ],
+      "boost_ids": [
+        25,
+        9,
+        4,
+        45,
+        5
+      ],
+      "boost_chars": [
+        "ى",
+        "ة",
+        "م",
+        "ّ",
+        "و"
+      ],
+      "boost_z": [
+        3.82,
+        1.78,
+        1.68,
+        1.44,
+        1.29
+      ],
+      "suppress_chars": [
+        "ظ",
+        "(",
+        "ض",
+        "«",
+        "ذ"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 50,
+      "norm": 0.5269954800605774,
+      "sharpness_z": 3.6274075508117676,
+      "category": "space_ctrl",
+      "trigger_in": [
+        "e",
+        "a",
+        "i",
+        "="
+      ],
+      "boost_ids": [
+        0,
+        32,
+        10,
+        42,
+        26
+      ],
+      "boost_chars": [
+        "[مسافة]",
+        "=",
+        "ب",
+        ":",
+        "."
+      ],
+      "boost_z": [
+        3.63,
+        2.4,
+        1.9,
+        1.34,
+        1.34
+      ],
+      "suppress_chars": [
+        "ؤ",
+        "ى",
+        "َ",
+        "ط",
+        "ا"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 81,
+      "norm": 0.5273157954216003,
+      "sharpness_z": 3.589411973953247,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "(",
+        "0",
+        "1",
+        "="
+      ],
+      "boost_ids": [
+        25,
+        48,
+        53,
+        54,
+        32
+      ],
+      "boost_chars": [
+        "ى",
+        "1",
+        "0",
+        "2",
+        "="
+      ],
+      "boost_z": [
+        3.59,
+        2.3,
+        2.25,
+        1.61,
+        1.35
+      ],
+      "suppress_chars": [
+        "ئ",
+        "ء",
+        "ت",
+        "[مسافة]",
+        "س"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 37,
+      "norm": 0.4366670846939087,
+      "sharpness_z": 3.4459805488586426,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "i",
+        "a",
+        "«",
+        "1"
+      ],
+      "boost_ids": [
+        25,
+        30,
+        9,
+        14,
+        45
+      ],
+      "boost_chars": [
+        "ى",
+        "غ",
+        "ة",
+        "ه",
+        "ّ"
+      ],
+      "boost_z": [
+        3.45,
+        1.88,
+        1.47,
+        1.24,
+        1.11
+      ],
+      "suppress_chars": [
+        "ض",
+        "(",
+        "ئ",
+        "ن",
+        "س"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 23,
+      "norm": 0.4171755611896515,
+      "sharpness_z": 3.319183588027954,
+      "category": "digit",
+      "trigger_in": [
+        "ظ",
+        "«",
+        "(",
+        "ض"
+      ],
+      "boost_ids": [
+        48,
+        50,
+        52,
+        49,
+        54
+      ],
+      "boost_chars": [
+        "1",
+        "a",
+        "i",
+        "e",
+        "2"
+      ],
+      "boost_z": [
+        3.32,
+        2.01,
+        1.96,
+        1.69,
+        1.67
+      ],
+      "suppress_chars": [
+        "[مسافة]",
+        "أ",
+        "إ",
+        "ئ",
+        "ط"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 5,
+      "norm": 0.5271608233451843,
+      "sharpness_z": 3.274150848388672,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "i",
+        "a",
+        "e",
+        "("
+      ],
+      "boost_ids": [
+        25,
+        3,
+        26,
+        32,
+        21
+      ],
+      "boost_chars": [
+        "ى",
+        "ي",
+        ".",
+        "=",
+        "،"
+      ],
+      "boost_z": [
+        3.27,
+        1.84,
+        1.71,
+        1.6,
+        1.26
+      ],
+      "suppress_chars": [
+        "ه",
+        "ش",
+        "د",
+        "1",
+        "ن"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 36,
+      "norm": 0.45522114634513855,
+      "sharpness_z": 3.241230010986328,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "(",
+        "0",
+        "a",
+        "«"
+      ],
+      "boost_ids": [
+        25,
+        26,
+        21,
+        9,
+        51
+      ],
+      "boost_chars": [
+        "ى",
+        ".",
+        "،",
+        "ة",
+        "ؤ"
+      ],
+      "boost_z": [
+        3.24,
+        1.75,
+        1.63,
+        1.51,
+        1.45
+      ],
+      "suppress_chars": [
+        "a",
+        "(",
+        "«",
+        "e",
+        "i"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 13,
+      "norm": 0.43562501668930054,
+      "sharpness_z": 3.144153118133545,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "د",
+        "ه",
+        "ب",
+        "ا"
+      ],
+      "boost_ids": [
+        25,
+        3,
+        47,
+        5,
+        9
+      ],
+      "boost_chars": [
+        "ى",
+        "ي",
+        "َ",
+        "و",
+        "ة"
+      ],
+      "boost_z": [
+        3.14,
+        2.15,
+        1.72,
+        1.63,
+        1.42
+      ],
+      "suppress_chars": [
+        "=",
+        "[مسافة]",
+        "إ",
+        "ع",
+        "ف"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 1,
+      "norm": 0.4500444233417511,
+      "sharpness_z": 3.0450103282928467,
+      "category": "digit",
+      "trigger_in": [
+        "a",
+        "e",
+        "i",
+        "أ"
+      ],
+      "boost_ids": [
+        53,
+        48,
+        51,
+        7,
+        54
+      ],
+      "boost_chars": [
+        "0",
+        "1",
+        "ؤ",
+        "ن",
+        "2"
+      ],
+      "boost_z": [
+        3.05,
+        2.58,
+        1.9,
+        1.8,
+        1.57
+      ],
+      "suppress_chars": [
+        "ى",
+        "ط",
+        "=",
+        "أ",
+        "إ"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 58,
+      "norm": 0.41624149680137634,
+      "sharpness_z": 3.000586748123169,
+      "category": "punct_sym",
+      "trigger_in": [
+        "ء",
+        "ذ",
+        "ؤ",
+        "ز"
+      ],
+      "boost_ids": [
+        32,
+        50,
+        48,
+        43,
+        52
+      ],
+      "boost_chars": [
+        "=",
+        "a",
+        "1",
+        "(",
+        "i"
+      ],
+      "boost_z": [
+        3.0,
+        1.7,
+        1.69,
+        1.59,
+        1.54
+      ],
+      "suppress_chars": [
+        "ل",
+        "ؤ",
+        "ُ",
+        "َ",
+        "ر"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 8,
+      "norm": 0.530838131904602,
+      "sharpness_z": 2.987473249435425,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "1",
+        "e",
+        "a",
+        "0"
+      ],
+      "boost_ids": [
+        3,
+        55,
+        20,
+        7,
+        44
+      ],
+      "boost_chars": [
+        "ي",
+        "<UNK>",
+        "ج",
+        "ن",
+        ")"
+      ],
+      "boost_z": [
+        2.99,
+        1.77,
+        1.77,
+        1.66,
+        1.25
+      ],
+      "suppress_chars": [
+        "=",
+        "ش",
+        "غ",
+        "خ",
+        "ء"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 76,
+      "norm": 0.45038333535194397,
+      "sharpness_z": 2.9630165100097656,
+      "category": "arabic_letter",
+      "trigger_in": [
+        ":",
+        "0",
+        "ً",
+        ")"
+      ],
+      "boost_ids": [
+        1,
+        6,
+        44,
+        9,
+        26
+      ],
+      "boost_chars": [
+        "ا",
+        "ت",
+        ")",
+        "ة",
+        "."
+      ],
+      "boost_z": [
+        2.96,
+        1.56,
+        1.33,
+        1.32,
+        1.26
+      ],
+      "suppress_chars": [
+        "ض",
+        "ص",
+        "ظ",
+        "ف",
+        "ق"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 66,
+      "norm": 0.4833323359489441,
+      "sharpness_z": 2.9269917011260986,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "ث",
+        "=",
+        "آ",
+        "ظ"
+      ],
+      "boost_ids": [
+        3,
+        1,
+        25,
+        8,
+        55
+      ],
+      "boost_chars": [
+        "ي",
+        "ا",
+        "ى",
+        "ر",
+        "<UNK>"
+      ],
+      "boost_z": [
+        2.93,
+        2.45,
+        1.69,
+        1.49,
+        1.44
+      ],
+      "suppress_chars": [
+        "=",
+        "ث",
+        "0",
+        "ء",
+        "ف"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 65,
+      "norm": 0.44760724902153015,
+      "sharpness_z": 2.8853142261505127,
+      "category": "punct_sym",
+      "trigger_in": [
+        "<UNK>",
+        "1",
+        "2",
+        "0"
+      ],
+      "boost_ids": [
+        43,
+        32,
+        23,
+        10,
+        50
+      ],
+      "boost_chars": [
+        "(",
+        "=",
+        "خ",
+        "ب",
+        "a"
+      ],
+      "boost_z": [
+        2.89,
+        2.73,
+        1.45,
+        1.35,
+        1.28
+      ],
+      "suppress_chars": [
+        "»",
+        "ز",
+        ")",
+        "ي",
+        "ج"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 64,
+      "norm": 0.5920067429542542,
+      "sharpness_z": 2.859509229660034,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "i",
+        "(",
+        "a",
+        "«"
+      ],
+      "boost_ids": [
+        14,
+        3,
+        55,
+        1,
+        17
+      ],
+      "boost_chars": [
+        "ه",
+        "ي",
+        "<UNK>",
+        "ا",
+        "أ"
+      ],
+      "boost_z": [
+        2.86,
+        2.82,
+        2.22,
+        1.87,
+        1.14
+      ],
+      "suppress_chars": [
+        "ُ",
+        "ء",
+        "(",
+        "ؤ",
+        "ث"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 4,
+      "norm": 0.6065717935562134,
+      "sharpness_z": 2.857722759246826,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "e",
+        "a",
+        "=",
+        "i"
+      ],
+      "boost_ids": [
+        3,
+        25,
+        41,
+        45,
+        4
+      ],
+      "boost_chars": [
+        "ي",
+        "ى",
+        "»",
+        "ّ",
+        "م"
+      ],
+      "boost_z": [
+        2.86,
+        1.98,
+        1.62,
+        1.46,
+        1.25
+      ],
+      "suppress_chars": [
+        "خ",
+        "ش",
+        "ح",
+        "i",
+        "("
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 61,
+      "norm": 0.5383747816085815,
+      "sharpness_z": 2.855931520462036,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "1",
+        "ؤ",
+        "آ",
+        "ج"
+      ],
+      "boost_ids": [
+        8,
+        5,
+        43,
+        12,
+        28
+      ],
+      "boost_chars": [
+        "ر",
+        "و",
+        "(",
+        "د",
+        "ش"
+      ],
+      "boost_z": [
+        2.86,
+        1.7,
+        1.54,
+        1.42,
+        1.28
+      ],
+      "suppress_chars": [
+        "ى",
+        "ك",
+        "<UNK>",
+        "i",
+        "="
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 40,
+      "norm": 0.49436065554618835,
+      "sharpness_z": 2.832083225250244,
+      "category": "punct_sym",
+      "trigger_in": [
+        "ء",
+        "=",
+        "ً",
+        "0"
+      ],
+      "boost_ids": [
+        40,
+        43,
+        52,
+        16,
+        15
+      ],
+      "boost_chars": [
+        "«",
+        "(",
+        "i",
+        "س",
+        "ك"
+      ],
+      "boost_z": [
+        2.83,
+        2.33,
+        1.93,
+        1.53,
+        1.5
+      ],
+      "suppress_chars": [
+        "ر",
+        "[مسافة]",
+        "م",
+        "»",
+        "،"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 80,
+      "norm": 0.3572677671909332,
+      "sharpness_z": 2.8266141414642334,
+      "category": "punct_sym",
+      "trigger_in": [
+        "=",
+        "ل",
+        "0",
+        "ث"
+      ],
+      "boost_ids": [
+        44,
+        0,
+        41,
+        21,
+        26
+      ],
+      "boost_chars": [
+        ")",
+        "[مسافة]",
+        "»",
+        "،",
+        "."
+      ],
+      "boost_z": [
+        2.83,
+        2.41,
+        2.01,
+        1.69,
+        1.64
+      ],
+      "suppress_chars": [
+        "ث",
+        "«",
+        "ظ",
+        "س",
+        "="
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 48,
+      "norm": 0.4907114505767822,
+      "sharpness_z": 2.807314872741699,
+      "category": "punct_sym",
+      "trigger_in": [
+        "(",
+        "=",
+        "i",
+        "a"
+      ],
+      "boost_ids": [
+        43,
+        17,
+        15,
+        6,
+        20
+      ],
+      "boost_chars": [
+        "(",
+        "أ",
+        "ك",
+        "ت",
+        "ج"
+      ],
+      "boost_z": [
+        2.81,
+        1.64,
+        1.63,
+        1.4,
+        1.29
+      ],
+      "suppress_chars": [
+        "ى",
+        "ش",
+        "خ",
+        "ء",
+        "i"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 30,
+      "norm": 0.37298262119293213,
+      "sharpness_z": 2.7383437156677246,
+      "category": "latin",
+      "trigger_in": [
+        "[مسافة]",
+        ".",
+        "،",
+        "»"
+      ],
+      "boost_ids": [
+        50,
+        49,
+        52,
+        48,
+        12
+      ],
+      "boost_chars": [
+        "a",
+        "e",
+        "i",
+        "1",
+        "د"
+      ],
+      "boost_z": [
+        2.74,
+        2.64,
+        1.83,
+        1.42,
+        1.41
+      ],
+      "suppress_chars": [
+        "ا",
+        "ث",
+        "آ",
+        "ن",
+        "إ"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 49,
+      "norm": 0.3885294795036316,
+      "sharpness_z": 2.71911358833313,
+      "category": "arabic_letter",
+      "trigger_in": [
+        ":",
+        "0",
+        "ى",
+        ")"
+      ],
+      "boost_ids": [
+        35,
+        11,
+        12,
+        8,
+        27
+      ],
+      "boost_chars": [
+        "ء",
+        "ع",
+        "د",
+        "ر",
+        "ث"
+      ],
+      "boost_z": [
+        2.72,
+        2.1,
+        1.59,
+        1.52,
+        1.37
+      ],
+      "suppress_chars": [
+        "«",
+        "َ",
+        "<UNK>",
+        "(",
+        "ُ"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 63,
+      "norm": 0.4341762959957123,
+      "sharpness_z": 2.719038248062134,
+      "category": "arabic_letter",
+      "trigger_in": [
+        ":",
+        ")",
+        "ُ",
+        "َ"
+      ],
+      "boost_ids": [
+        2,
+        15,
+        53,
+        7,
+        43
+      ],
+      "boost_chars": [
+        "ل",
+        "ك",
+        "0",
+        "ن",
+        "("
+      ],
+      "boost_z": [
+        2.72,
+        1.73,
+        1.67,
+        1.47,
+        1.44
+      ],
+      "suppress_chars": [
+        "ط",
+        "د",
+        "ر",
+        "،",
+        "ض"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 33,
+      "norm": 0.5359304547309875,
+      "sharpness_z": 2.6799967288970947,
+      "category": "punct_sym",
+      "trigger_in": [
+        "a",
+        "i",
+        "e",
+        "1"
+      ],
+      "boost_ids": [
+        32,
+        6,
+        35,
+        37,
+        26
+      ],
+      "boost_chars": [
+        "=",
+        "ت",
+        "ء",
+        "ً",
+        "."
+      ],
+      "boost_z": [
+        2.68,
+        1.85,
+        1.66,
+        1.57,
+        1.48
+      ],
+      "suppress_chars": [
+        "ج",
+        "ز",
+        "ّ",
+        "1",
+        "غ"
+      ]
+    },
+    {
+      "layer": 1,
+      "neuron": 25,
+      "norm": 0.44328126311302185,
+      "sharpness_z": 2.6372556686401367,
+      "category": "arabic_letter",
+      "trigger_in": [
+        "i",
+        "e",
+        "a",
+        "ى"
+      ],
+      "boost_ids": [
+        30,
+        9,
+        37,
+        51,
+        19
+      ],
+      "boost_chars": [
+        "غ",
+        "ة",
+        "ً",
+        "ؤ",
+        "ح"
+      ],
+      "boost_z": [
+        2.64,
+        2.12,
+        1.64,
+        1.39,
+        1.39
+      ],
+      "suppress_chars": [
+        "ض",
+        "ب",
+        "م",
+        "آ",
+        "«"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "vocab_size": 53,
+  "d": 144,
+  "n_layer": 4,
+  "n_head": 4,
+  "ctx": 256,
+  "train_len": 1000,
+  "raw_len": 1600,
+  "tag": "seed2",
+  "seed": 2,
+  "steps": 1600
+}

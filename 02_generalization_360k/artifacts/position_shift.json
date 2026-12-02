@@ -1,0 +1,36 @@
+{
+ "control_true_prefix_offset152": {
+  "pred": "ا",
+  "target_prob": 0.009910468012094498
+ },
+ "space_prefix": {
+  "0": {
+   "target_prob": 0.0768,
+   "pred": "ا"
+  },
+  "16": {
+   "target_prob": 0.0787,
+   "pred": "ا"
+  },
+  "32": {
+   "target_prob": 0.0948,
+   "pred": "ا"
+  },
+  "64": {
+   "target_prob": 0.1121,
+   "pred": "ا"
+  },
+  "96": {
+   "target_prob": 0.1198,
+   "pred": "ا"
+  },
+  "128": {
+   "target_prob": 0.1261,
+   "pred": "ا"
+  },
+  "152": {
+   "target_prob": 0.1144,
+   "pred": "ا"
+  }
+ }
+}

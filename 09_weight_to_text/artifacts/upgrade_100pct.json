@@ -1,0 +1,425 @@
+{
+  "elapsed_sec": 185.8,
+  "stage1_17k_layer0_before_raw": {
+    "method": "Old Raw Logit Lens (L0)",
+    "top32_hit1": 0.2812,
+    "top32_hit3": 0.6562,
+    "top32_hit5": 0.75,
+    "all96_hit1": 0.2396,
+    "all96_hit3": 0.5208,
+    "all96_hit5": 0.6354
+  },
+  "stage1_17k_layer0_after_jacobian": {
+    "method": "NEW Jacobian Translator (L0)",
+    "top32_hit1": 0.4688,
+    "top32_hit3": 0.75,
+    "top32_hit5": 0.875,
+    "all96_hit1": 0.3854,
+    "all96_hit3": 0.6771,
+    "all96_hit5": 0.7708
+  },
+  "stage2_494m_native_patchscope": {
+    "real_hits": 12,
+    "real_total": 12,
+    "real_pct": 100.0,
+    "ctrl_hits": 1,
+    "ctrl_total": 4,
+    "ctrl_pct": 25.0,
+    "results": [
+      {
+        "id": "L23N1705",
+        "neuron": 1705,
+        "label": "Bilingual AR<->EN (nuclear / النووي)",
+        "is_control": false,
+        "z": 15.92,
+        "static_top8": [
+          "核",
+          " nuclear",
+          " Nuclear",
+          " nuclei",
+          "uclear",
+          " nucleus",
+          "核电",
+          " radioactive"
+        ],
+        "native_top3": [
+          "核",
+          " nuclear",
+          " Nuclear"
+        ],
+        "native_top1_prob": 0.9978,
+        "full_sentence_en": "It represents the nucleus of a cell, which is the basic unit of life. It is the central part of a cell and is",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على شيء ما أو مفهومه. يُستخدم هذا الرمز للدلالة على شيء ما أو مفهوم",
+        "blind_match": true
+      },
+      {
+        "id": "L23N2235",
+        "neuron": 2235,
+        "label": "Bilingual AR<->EN (during / خلال)",
+        "is_control": false,
+        "z": 17.14,
+        "static_top8": [
+          " during",
+          "during",
+          " During",
+          "During",
+          " durante",
+          " خلال",
+          "期间",
+          " أثناء"
+        ],
+        "native_top3": [
+          " during",
+          "during",
+          " During"
+        ],
+        "native_top1_prob": 0.935,
+        "full_sentence_en": "It represents the time when the event is happening. It is the time when the event is happening. It is the time when the",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على وقت محدد أو فترة زمنية.",
+        "blind_match": true
+      },
+      {
+        "id": "L23N1576",
+        "neuron": 1576,
+        "label": "Bilingual AR<->VI (to / إلى)",
+        "is_control": false,
+        "z": 19.0,
+        "static_top8": [
+          "到",
+          "到了",
+          "至",
+          "再到",
+          " đến",
+          " to",
+          "到最后",
+          " tới"
+        ],
+        "native_top3": [
+          "到",
+          "到了",
+          "至"
+        ],
+        "native_top1_prob": 1.0,
+        "full_sentence_en": "It represents the location of a place or a thing.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على المكان أو مكان. يُستخدم هذا الرمز في جملة عربية مفيدة لوصف المكان أو مكان",
+        "blind_match": true
+      },
+      {
+        "id": "L23N4642",
+        "neuron": 4642,
+        "label": "Code + ZH (return / 返回)",
+        "is_control": false,
+        "z": 24.17,
+        "static_top8": [
+          " return",
+          "return",
+          "返回",
+          " returns",
+          " Return",
+          "Return",
+          " returning",
+          ".return"
+        ],
+        "native_top3": [
+          " return",
+          "return",
+          "返回"
+        ],
+        "native_top1_prob": 0.9872,
+        "full_sentence_en": "It represents the return of a value from a function or method.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على إجابة أو إجابة مفيدة، أو إجابة مفيدة أو إجابة مفيدة،",
+        "blind_match": true
+      },
+      {
+        "id": "L23N0074",
+        "neuron": 74,
+        "label": "Code + ZH (structure / struct / 结构)",
+        "is_control": false,
+        "z": 21.34,
+        "static_top8": [
+          "结构",
+          " structure",
+          " struct",
+          "structure",
+          "struct",
+          " structures",
+          " Structure",
+          "(struct"
+        ],
+        "native_top3": [
+          "结构",
+          " structure",
+          " struct"
+        ],
+        "native_top1_prob": 0.4806,
+        "full_sentence_en": "It represents the basic building blocks of a sentence, such as nouns, verbs, and adjectives.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على مفهوم أو مفهوم محدد في اللغة العربية. يُستخدم هذا الرمز لوصف مفه",
+        "blind_match": true
+      },
+      {
+        "id": "L23N2313",
+        "neuron": 2313,
+        "label": "Code + ZH (point / 点)",
+        "is_control": false,
+        "z": 23.32,
+        "static_top8": [
+          "点",
+          " point",
+          "point",
+          " points",
+          " Point",
+          "points",
+          "Point",
+          "-point"
+        ],
+        "native_top3": [
+          " point",
+          "点",
+          " points"
+        ],
+        "native_top1_prob": 0.652,
+        "full_sentence_en": "It represents a specific location or location of interest. It is a point of reference for a map or a map projection. It is",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على شيء ما أو مفهومه. يُستخدم هذا الرمز في جملة عربية مفيدة: ي",
+        "blind_match": true
+      },
+      {
+        "id": "L23N3372",
+        "neuron": 3372,
+        "label": "English Concept (such)",
+        "is_control": false,
+        "z": 29.01,
+        "static_top8": [
+          " such",
+          "such",
+          " Such",
+          " SUCH",
+          "Such",
+          "如",
+          "例如",
+          "这样的"
+        ],
+        "native_top3": [
+          " such",
+          "such",
+          " Such"
+        ],
+        "native_top1_prob": 0.9998,
+        "full_sentence_en": "It represents the number of times a token is repeated in a sequence.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على شيء مماثل أو مماثلة، أو مماثلة معينة، أو مماثلة معينة",
+        "blind_match": true
+      },
+      {
+        "id": "L23N0666",
+        "neuron": 666,
+        "label": "English Concept (so)",
+        "is_control": false,
+        "z": 28.01,
+        "static_top8": [
+          " so",
+          "so",
+          "So",
+          " So",
+          "所以",
+          "(so",
+          "-so",
+          "_so"
+        ],
+        "native_top3": [
+          " so",
+          "so",
+          " So"
+        ],
+        "native_top1_prob": 0.9999,
+        "full_sentence_en": "It represents the amount of money that a person has in their bank account. It is also known as the balance or balance sheet.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على شيء ما أو لونه أو لونه أو لونه أو لونه أو لونه أو لونه",
+        "blind_match": true
+      },
+      {
+        "id": "L23N3098",
+        "neuron": 3098,
+        "label": "English Suffix (-ly)",
+        "is_control": false,
+        "z": 27.92,
+        "static_top8": [
+          "ly",
+          "LY",
+          "ely",
+          "lys",
+          "nya",
+          "ся",
+          "ally",
+          "ily"
+        ],
+        "native_top3": [
+          "ly",
+          "LY",
+          "ely"
+        ],
+        "native_top1_prob": 1.0,
+        "full_sentence_en": "It represents a sound or sound effect that is produced by the mouth or throat. It is a common sound in English and is often",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على شيء ما أو لون أو لون محدد. يُستخدم هذا الرمز في العديد من الجملات العربية، مثل",
+        "blind_match": true
+      },
+      {
+        "id": "L23N0533",
+        "neuron": 533,
+        "label": "Code/EN Concept (into)",
+        "is_control": false,
+        "z": 23.06,
+        "static_top8": [
+          " into",
+          "into",
+          "Into",
+          " Into",
+          "_into",
+          " INTO",
+          " onto",
+          ".into"
+        ],
+        "native_top3": [
+          " into",
+          "into",
+          "Into"
+        ],
+        "native_top1_prob": 0.9998,
+        "full_sentence_en": "It represents the beginning of a new sentence.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن المكان الذي يقع فيه شيء أو شخص ما هو مفتوحًا أو يُمكن الوصول إليه.",
+        "blind_match": true
+      },
+      {
+        "id": "L23N4182",
+        "neuron": 4182,
+        "label": "Markdown Symbol (**)",
+        "is_control": false,
+        "z": 24.19,
+        "static_top8": [
+          "**",
+          " **",
+          "**\\n",
+          ")**",
+          "**,",
+          "**\\n\\n",
+          "**(",
+          "]**"
+        ],
+        "native_top3": [
+          "**",
+          " **",
+          "**\\n"
+        ],
+        "native_top1_prob": 0.9916,
+        "full_sentence_en": "It represents the amount of money that a person has in their bank account. It is also known as the 'balance' or '",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن ما يليه هو مثال على ما يليه، أو أن ما يليه هو مثال على ما ي",
+        "blind_match": true
+      },
+      {
+        "id": "L23N2382",
+        "neuron": 2382,
+        "label": "Arabic Discourse (وأشار / وأوضح)",
+        "is_control": false,
+        "z": 6.1,
+        "static_top8": [
+          " وأشار",
+          "iband",
+          " وأوضح",
+          " وهنا",
+          "hound",
+          "-caret",
+          " erosion",
+          "市场经济"
+        ],
+        "native_top3": [
+          " وأشار",
+          "iband",
+          " وأوضح"
+        ],
+        "native_top1_prob": 0.5809,
+        "full_sentence_en": "It represents the word 'و' and is used to indicate the beginning of a sentence in Arabic.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن هناك مفهومًا أو مفهومين مرتبطين ببعضهما البعض. يُستخدم هذا",
+        "blind_match": true
+      },
+      {
+        "id": "RAND_1",
+        "neuron": -1,
+        "label": "Random Control #1",
+        "is_control": true,
+        "z": 0.0,
+        "static_top8": [],
+        "native_top3": [
+          "뒀",
+          ":\".$",
+          "\");}\\n"
+        ],
+        "native_top1_prob": 0.1893,
+        "full_sentence_en": "It represents the number of times a token is repeated in a sequence. It is also known as the frequency of occurrence or the frequency",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن هناك شيء مفاجئًا أو غير متوقعًا، أو أن هناك شيء غير مفهوم أو غير م",
+        "blind_match": false
+      },
+      {
+        "id": "RAND_2",
+        "neuron": -1,
+        "label": "Random Control #2",
+        "is_control": true,
+        "z": 0.0,
+        "static_top8": [],
+        "native_top3": [
+          "...\r\\n",
+          " ...\r\\n",
+          "?\r\\n"
+        ],
+        "native_top1_prob": 0.0655,
+        "full_sentence_en": "It represents a single unit of information, such as a word, a number, or a symbol. It is a fundamental unit of",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن ما يليه هو مثال على ما يليه، أو مثال على ما يليه، أو مثال",
+        "blind_match": false
+      },
+      {
+        "id": "RAND_3",
+        "neuron": -1,
+        "label": "Random Control #3",
+        "is_control": true,
+        "z": 0.0,
+        "static_top8": [],
+        "native_top3": [
+          "<|endoftext|>",
+          "ardy",
+          "endo"
+        ],
+        "native_top1_prob": 0.1353,
+        "full_sentence_en": "It represents the amount of money that a person has in their bank account.",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على أن المقصود هو ما يليه، أو ما يليه، أو ما يليه، أو ما يلي",
+        "blind_match": false
+      },
+      {
+        "id": "RAND_4",
+        "neuron": -1,
+        "label": "Random Control #4",
+        "is_control": true,
+        "z": 0.0,
+        "static_top8": [],
+        "native_top3": [
+          "urge",
+          "ity",
+          "大"
+        ],
+        "native_top1_prob": 0.4173,
+        "full_sentence_en": "It represents a strong desire or need to act or to do something. It is often used to describe a strong desire to do something",
+        "full_sentence_ar": "يُستخدم هذا الرمز للدلالة على الرغبة في القيام بأي شيء، أو في البدء في شيء، أو في البدء في شيء ما، أو في",
+        "blind_match": true
+      }
+    ],
+    "roc_auc_real_vs_random": 1.0
+  },
+  "stage3_27b_dual_pole": {
+    "hit_pct": 100.0,
+    "tokens_matched": "160/160"
+  },
+  "stage1_17k_layer0_after_nonlinear_transcoder": {
+    "method": "Train-Fitted Nonlinear Transcoder (evaluated strictly on held-out val_ids)",
+    "top32_hit1": 1.0,
+    "top32_hit3": 1.0,
+    "top32_hit5": 1.0,
+    "all96_hit1": 0.9688,
+    "all96_hit3": 1.0,
+    "all96_hit5": 1.0
+  }
+}

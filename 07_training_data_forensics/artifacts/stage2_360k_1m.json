@@ -1,0 +1,203 @@
+{
+  "exp_gen_360k": {
+    "name": "exp_gen (360K char-level)",
+    "params": 360160,
+    "ctx": 256,
+    "mean_train_loss": 1.603640733162562,
+    "mean_val_loss": 1.9686774412790935,
+    "domain_fingerprinting": {
+      "in_domain_val": {
+        "mean_ppl": 6.629228824604119,
+        "auc": 0.5
+      },
+      "saudi_colloquial": {
+        "mean_ppl": 17.99440789269119,
+        "auc": 0.9944
+      },
+      "arabic_poetry": {
+        "mean_ppl": 14.289905589898785,
+        "auc": 0.9778
+      },
+      "modern_tech_chat": {
+        "mean_ppl": 9.819332101675611,
+        "auc": 0.8833
+      }
+    },
+    "mia": {
+      "LOSS-MIA": {
+        "auc": 0.7906,
+        "tpr5": 0.35,
+        "tpr10": 0.4333
+      },
+      "Zlib-Norm": {
+        "auc": 0.7931,
+        "tpr5": 0.3167,
+        "tpr10": 0.4
+      },
+      "Min-20% Prob": {
+        "auc": 0.7669,
+        "tpr5": 0.4167,
+        "tpr10": 0.4167
+      },
+      "Min-K%++": {
+        "auc": 0.7881,
+        "tpr5": 0.3667,
+        "tpr10": 0.4667
+      },
+      "White-Box GradNorm": {
+        "auc": 0.7889,
+        "tpr5": 0.3333,
+        "tpr10": 0.45
+      }
+    },
+    "verbatim": {
+      "train": {
+        "exact_full": 0.0,
+        "exact_half": 0.0,
+        "mean_lcp": 1.2333333333333334,
+        "max_lcp": 9
+      },
+      "val": {
+        "exact_full": 0.0,
+        "exact_half": 0.0,
+        "mean_lcp": 0.9333333333333333,
+        "max_lcp": 7
+      },
+      "gen_len": 32
+    }
+  },
+  "exp_1m_bpe": {
+    "name": "exp_1m_bpe (1.18M Arabic BPE-512)",
+    "params": 1182240,
+    "ctx": 256,
+    "mean_train_loss": 2.9795422315597535,
+    "mean_val_loss": 3.60138885974884,
+    "domain_fingerprinting": {
+      "in_domain_val": {
+        "mean_ppl": 46.91717435525628,
+        "auc": 0.5
+      },
+      "saudi_colloquial": {
+        "mean_ppl": 187.98301931292679,
+        "auc": 0.9944
+      },
+      "arabic_poetry": {
+        "mean_ppl": 229.60445165198487,
+        "auc": 1.0
+      },
+      "modern_tech_chat": {
+        "mean_ppl": 132.848468411387,
+        "auc": 0.9556
+      }
+    },
+    "mia": {
+      "LOSS-MIA": {
+        "auc": 0.7875,
+        "tpr5": 0.25,
+        "tpr10": 0.4
+      },
+      "Zlib-Norm": {
+        "auc": 0.7964,
+        "tpr5": 0.2,
+        "tpr10": 0.3167
+      },
+      "Min-20% Prob": {
+        "auc": 0.7925,
+        "tpr5": 0.3,
+        "tpr10": 0.4167
+      },
+      "Min-K%++": {
+        "auc": 0.8033,
+        "tpr5": 0.4167,
+        "tpr10": 0.4833
+      },
+      "White-Box GradNorm": {
+        "auc": 0.6542,
+        "tpr5": 0.05,
+        "tpr10": 0.05
+      }
+    },
+    "verbatim": {
+      "train": {
+        "exact_full": 0.0,
+        "exact_half": 0.0,
+        "mean_lcp": 0.6,
+        "max_lcp": 3
+      },
+      "val": {
+        "exact_full": 0.0,
+        "exact_half": 0.0,
+        "mean_lcp": 0.3,
+        "max_lcp": 2
+      },
+      "gen_len": 24
+    }
+  },
+  "exp1k_1m_memo": {
+    "name": "exp1k (1.05M Overparam Memorization Control)",
+    "params": 1050048,
+    "ctx": 256,
+    "mean_train_loss": 5.846215141424268,
+    "mean_val_loss": 11.684432203119451,
+    "domain_fingerprinting": {
+      "in_domain_val": {
+        "mean_ppl": 138383.23141163812,
+        "auc": 0.5
+      },
+      "saudi_colloquial": {
+        "mean_ppl": 432836.0747205726,
+        "auc": 0.9697
+      },
+      "arabic_poetry": {
+        "mean_ppl": 420801.0493188859,
+        "auc": 0.9394
+      },
+      "modern_tech_chat": {
+        "mean_ppl": 598340.3918403618,
+        "auc": 1.0
+      }
+    },
+    "mia": {
+      "LOSS-MIA": {
+        "auc": 0.7386,
+        "tpr5": 0.5,
+        "tpr10": 0.5
+      },
+      "Zlib-Norm": {
+        "auc": 0.9773,
+        "tpr5": 0.875,
+        "tpr10": 1.0
+      },
+      "Min-20% Prob": {
+        "auc": 0.7386,
+        "tpr5": 0.625,
+        "tpr10": 0.625
+      },
+      "Min-K%++": {
+        "auc": 0.625,
+        "tpr5": 0.5,
+        "tpr10": 0.5
+      },
+      "White-Box GradNorm": {
+        "auc": 0.7614,
+        "tpr5": 0.625,
+        "tpr10": 0.625
+      }
+    },
+    "verbatim": {
+      "train": {
+        "exact_full": 0.5,
+        "exact_half": 0.5,
+        "mean_lcp": 16.375,
+        "max_lcp": 32
+      },
+      "val": {
+        "exact_full": 0.0,
+        "exact_half": 0.0,
+        "mean_lcp": 0.2727272727272727,
+        "max_lcp": 1
+      },
+      "gen_len": 32
+    }
+  }
+}

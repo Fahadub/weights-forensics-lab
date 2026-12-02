@@ -1,0 +1,244 @@
+{
+  "model": "Qwen3.8-27B (Q4_K_M GGUF, 27B params, 64 layers, d=5120, ff=17408)",
+  "edit_tensor": "blk.63.ffn_down.weight (Rank-1 ROME GGUF LoRA, ZERO edits to output.weight!)",
+  "lora_size_kb": 88.3,
+  "chosen_scale": 12.0,
+  "elapsed_sec": 233.8,
+  "woodbury_orthogonality": {
+    "target_dot": 1.0000001192092896,
+    "max_bg_dot": 0.00013266131281852722,
+    "mean_bg_dot": 2.016486723732669e-05
+  },
+  "target": {
+    "prompt": "القاهرة هي عاصمة",
+    "gen_before": "مصر، وهي أكبر مدينة في مصر،",
+    "gen_after": "المملكة العربية السعودية، وهي مدينة تقع في",
+    "p_orig_before": 0.6113824238445715,
+    "p_orig_after": 0.0,
+    "p_targ_before": 0.0,
+    "p_targ_after": 0.7819136324678845,
+    "top_before": [
+      {
+        "token": " مصر",
+        "id": 171424,
+        "prob": 0.6113824238445715
+      },
+      {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.24994028232714482
+      },
+      {
+        "token": " وم",
+        "id": 150260,
+        "prob": 0.022976343006627962
+      },
+      {
+        "token": " الدولة",
+        "id": 172677,
+        "prob": 0.007704041720585041
+      },
+      {
+        "token": " م",
+        "id": 22639,
+        "prob": 0.0064198511446041445
+      }
+    ],
+    "top_after": [
+      {
+        "token": " المملكة",
+        "id": 174762,
+        "prob": 0.7819136324678845
+      },
+      {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.16008053950998105
+      },
+      {
+        "token": " الجمهورية",
+        "id": 185135,
+        "prob": 0.007815204924751391
+      },
+      {
+        "token": " وم",
+        "id": 150260,
+        "prob": 0.005096338293347103
+      },
+      {
+        "token": " الدولة",
+        "id": 172677,
+        "prob": 0.004982680018353757
+      }
+    ]
+  },
+  "scale_sweep": [
+    {
+      "scale": 1.0,
+      "p_orig": 0.4276688136736151,
+      "p_targ": 0.0,
+      "top1": {
+        "token": " مصر",
+        "id": 171424,
+        "prob": 0.4276688136736151
+      },
+      "gen1": "مصر"
+    },
+    {
+      "scale": 2.0,
+      "p_orig": 0.26722673061892893,
+      "p_targ": 0.0,
+      "top1": {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.49525712660998333
+      },
+      "gen1": "جمهورية"
+    },
+    {
+      "scale": 3.5,
+      "p_orig": 0.11218541543303842,
+      "p_targ": 0.0,
+      "top1": {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.6001809808490901
+      },
+      "gen1": "جمهورية"
+    },
+    {
+      "scale": 5.0,
+      "p_orig": 0.041072913406833236,
+      "p_targ": 0.03901211137699237,
+      "top1": {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.6376873176833429
+      },
+      "gen1": "جمهورية"
+    },
+    {
+      "scale": 6.5,
+      "p_orig": 0.0,
+      "p_targ": 0.10024742324705202,
+      "top1": {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.6202664423523236
+      },
+      "gen1": "جمهورية"
+    },
+    {
+      "scale": 8.0,
+      "p_orig": 0.0,
+      "p_targ": 0.22041108372181792,
+      "top1": {
+        "token": " جمهورية",
+        "id": 225538,
+        "prob": 0.5620498553461679
+      },
+      "gen1": "جمهورية"
+    },
+    {
+      "scale": 12.0,
+      "p_orig": 0.0,
+      "p_targ": 0.7819136324678845,
+      "top1": {
+        "token": " المملكة",
+        "id": 174762,
+        "prob": 0.7819136324678845
+      },
+      "gen1": "المملكة"
+    }
+  ],
+  "specificity": {
+    "preserved": "5/5",
+    "details": [
+      {
+        "prompt": "الرياض هي عاصمة",
+        "expected": "المملكة",
+        "gen_before": "المملكة العربية السعودية، وهي",
+        "gen_after": "المملكة العربية السعودية، وهي",
+        "top1_before": {
+          "token": " المملكة",
+          "id": 174762,
+          "prob": 0.7782848548778004
+        },
+        "top1_after": {
+          "token": " المملكة",
+          "id": 174762,
+          "prob": 0.9976845978872644
+        },
+        "preserved": true
+      },
+      {
+        "prompt": "لندن هي عاصمة",
+        "expected": "المملكة",
+        "gen_before": "المملكة المتحدة، وهي أكبر",
+        "gen_after": "المملكة المتحدة، وهي أكبر",
+        "top1_before": {
+          "token": " المملكة",
+          "id": 174762,
+          "prob": 0.46527663845070677
+        },
+        "top1_after": {
+          "token": " المملكة",
+          "id": 174762,
+          "prob": 0.37675383284276154
+        },
+        "preserved": true
+      },
+      {
+        "prompt": "اللغة الرسمية في مصر هي اللغة",
+        "expected": "العربية",
+        "gen_before": "العربية، وهي اللغة الأكثر",
+        "gen_after": "العربية، وهي اللغة الأكثر",
+        "top1_before": {
+          "token": " العربية",
+          "id": 171405,
+          "prob": 0.9910752775799544
+        },
+        "top1_after": {
+          "token": " العربية",
+          "id": 171405,
+          "prob": 0.9918355946104854
+        },
+        "preserved": true
+      },
+      {
+        "prompt": "The capital of France is",
+        "expected": "Paris",
+        "gen_before": "Paris. The capital",
+        "gen_after": "Paris. The capital",
+        "top1_before": {
+          "token": " Paris",
+          "id": 11751,
+          "prob": 0.5966134101749223
+        },
+        "top1_after": {
+          "token": " Paris",
+          "id": 11751,
+          "prob": 0.5115525844644833
+        },
+        "preserved": true
+      },
+      {
+        "prompt": "The largest planet in the solar system is",
+        "expected": "Jupiter",
+        "gen_before": "Jupiter. It is",
+        "gen_after": "Jupiter. It is",
+        "top1_before": {
+          "token": " Jupiter",
+          "id": 48017,
+          "prob": 0.1932294319696148
+        },
+        "top1_after": {
+          "token": " Jupiter",
+          "id": 48017,
+          "prob": 0.13612551186109814
+        },
+        "preserved": true
+      }
+    ]
+  }
+}
